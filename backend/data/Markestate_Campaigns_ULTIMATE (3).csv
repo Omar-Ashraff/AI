@@ -1,0 +1,801 @@
+Campaign_ID,Start_Date,Month,Target_Persona,Channel,Ad_Format,Budget_EGP,Impressions,Clicks,Leads_Generated,Cost_Per_Lead,ROI_Score,Outcome
+CMP-1000,2024-03-03,3,Elite Tycoon,Cold Call,Article,223132,4462640,40803,1632,136,1.07,Average
+CMP-1001,2024-06-23,6,Old Money / Aristocrat,Google Search,Lead Gen Form,132825,1328250,11384,455,291,0.98,Average
+CMP-1002,2024-08-26,8,Successful Family,Facebook,Short Video (Reel),144186,2883720,27117,1084,133,1.11,Average
+CMP-1003,2023-05-08,5,Stability Seeker,LinkedIn,Single Image,52264,209056,941,18,2903,0.49,Failed
+CMP-1004,2025-02-09,2,Old Money / Aristocrat,Billboards,Article,203043,4060860,36863,1474,137,1.13,Average
+CMP-1005,2023-04-17,4,Old Money / Aristocrat,Facebook,Lead Gen Form,230186,4603720,53363,2134,107,1.19,Average
+CMP-1006,2023-11-04,11,Successful Family,Instagram,Single Image,244033,4880660,48373,1934,126,0.95,Average
+CMP-1007,2024-08-31,8,Old Money / Aristocrat,Google Search,Short Video (Reel),54323,543230,4702,188,288,0.84,Average
+CMP-1008,2024-11-03,11,Successful Family,Instagram,Single Image,157668,3153360,30546,1221,129,0.95,Average
+CMP-1009,2023-01-16,1,Strategic Investor,Billboards,Lead Gen Form,116416,2328320,23177,927,125,0.82,Average
+CMP-1010,2023-03-03,3,Elite Tycoon,Instagram,Carousel,148045,2960900,24219,968,152,1.09,Average
+CMP-1011,2024-03-17,3,Successful Family,TikTok,Carousel,234965,11748250,134170,5366,43,0.96,Average
+CMP-1012,2023-04-25,4,Elite Tycoon,Billboards,Carousel,94708,1894160,55582,5558,17,2.71,Successful
+CMP-1013,2024-04-07,4,Successful Family,TikTok,Single Image,90926,4546300,40869,1634,55,1.14,Average
+CMP-1014,2023-09-14,9,Stability Seeker,Billboards,Article,37390,747800,6107,244,153,1.06,Average
+CMP-1015,2024-07-29,7,Successful Family,Instagram,Article,145127,2902540,33438,1337,108,0.92,Average
+CMP-1016,2024-12-11,12,Old Money / Aristocrat,Cold Call,Short Video (Reel),196673,3933460,38607,1544,127,1.18,Average
+CMP-1017,2023-11-25,11,Stability Seeker,Facebook,Carousel,75781,1515620,28669,2064,36,2.14,Successful
+CMP-1018,2024-10-30,10,Old Money / Aristocrat,Cold Call,Single Image,167193,3343860,32462,1298,128,1.18,Average
+CMP-1019,2024-12-13,12,Stability Seeker,Billboards,Carousel,173257,3465140,36337,1453,119,1.09,Average
+CMP-1020,2025-01-17,1,Global Citizen / Expat,Facebook,Carousel,212825,4256500,50202,2008,105,1.14,Average
+CMP-1021,2024-10-13,10,Stability Seeker,TikTok,Short Video (Reel),156895,7844750,87143,3485,45,1.03,Average
+CMP-1022,2023-09-17,9,Strategic Investor,LinkedIn,Short Video (Reel),65501,262004,2769,110,595,1.05,Average
+CMP-1023,2023-09-04,9,Global Citizen / Expat,Cold Call,Article,237498,4749960,130800,13080,18,2.02,Successful
+CMP-1024,2025-01-26,1,Successful Family,TikTok,Lead Gen Form,249240,12462000,115280,4611,54,0.82,Average
+CMP-1025,2024-07-16,7,Strategic Investor,Google Search,Lead Gen Form,104068,1040680,11400,456,228,1.02,Average
+CMP-1026,2024-02-21,2,Successful Family,Google Search,Short Video (Reel),186523,1865230,19190,767,243,1.03,Average
+CMP-1027,2024-05-11,5,Successful Family,TikTok,Single Image,45326,2266300,23357,934,48,0.82,Average
+CMP-1028,2023-10-10,10,Successful Family,Billboards,Single Image,151998,3039960,33873,1354,112,0.84,Average
+CMP-1029,2024-11-26,11,Elite Tycoon,Facebook,Short Video (Reel),75822,1516440,16940,677,111,1.09,Average
+CMP-1030,2023-05-30,5,Stability Seeker,Instagram,Single Image,127367,2547340,25974,1038,122,0.84,Average
+CMP-1031,2024-02-29,2,Successful Family,LinkedIn,Article,32934,131736,1557,62,531,0.84,Average
+CMP-1032,2023-08-08,8,Successful Family,Cold Call,Lead Gen Form,183390,3667800,29925,1197,153,1.05,Average
+CMP-1033,2023-11-02,11,Stability Seeker,LinkedIn,Short Video (Reel),55145,220580,1142,22,2506,0.44,Failed
+CMP-1034,2023-05-17,5,Strategic Investor,Cold Call,Short Video (Reel),29065,581300,5561,222,130,1.08,Average
+CMP-1035,2025-03-08,3,Strategic Investor,Google Search,Short Video (Reel),113485,1134850,13444,537,211,0.92,Average
+CMP-1036,2023-03-24,3,Old Money / Aristocrat,Cold Call,Lead Gen Form,61514,1230280,11487,459,134,0.95,Average
+CMP-1037,2023-08-10,8,Old Money / Aristocrat,Billboards,Short Video (Reel),46526,930520,9878,395,117,0.9,Average
+CMP-1038,2024-04-25,4,Stability Seeker,Facebook,Lead Gen Form,78037,1560740,39005,3370,23,1.77,Successful
+CMP-1039,2023-12-15,12,Global Citizen / Expat,Google Search,Lead Gen Form,109117,1091170,24959,1996,54,2.18,Successful
+CMP-1040,2023-08-30,8,Successful Family,Billboards,Single Image,162968,3259360,32350,1294,125,1.07,Average
+CMP-1041,2024-09-06,9,Elite Tycoon,Billboards,Lead Gen Form,91051,1821020,101371,15205,5,7.33,Successful
+CMP-1042,2025-01-10,1,Global Citizen / Expat,Instagram,Lead Gen Form,54323,1086460,18290,1463,37,2.05,Successful
+CMP-1043,2024-04-17,4,Strategic Investor,Cold Call,Article,211875,4237500,34116,1364,155,1.19,Average
+CMP-1044,2023-04-18,4,Old Money / Aristocrat,Google Search,Short Video (Reel),122165,1221650,11676,467,261,1.06,Average
+CMP-1045,2024-05-03,5,Stability Seeker,Billboards,Carousel,27057,541140,5077,203,133,0.83,Average
+CMP-1046,2023-03-24,3,Strategic Investor,Google Search,Carousel,121714,1217140,14576,583,208,1.08,Average
+CMP-1047,2024-11-05,11,Strategic Investor,Cold Call,Single Image,158704,3174080,30931,1237,128,1.19,Average
+CMP-1048,2023-06-08,6,Stability Seeker,Billboards,Article,132133,2642660,24761,990,133,0.92,Average
+CMP-1049,2023-04-06,4,Stability Seeker,Facebook,Lead Gen Form,76178,1523560,30196,2608,29,2.28,Successful
+CMP-1050,2025-02-12,2,Stability Seeker,TikTok,Short Video (Reel),241703,12085150,110593,4423,54,0.94,Average
+CMP-1051,2024-05-31,5,Stability Seeker,LinkedIn,Single Image,98296,393184,2080,41,2397,0.56,Failed
+CMP-1052,2024-06-28,6,Successful Family,Billboards,Lead Gen Form,122071,2441420,23820,952,128,0.99,Average
+CMP-1053,2023-03-01,3,Strategic Investor,TikTok,Lead Gen Form,233985,11699250,134258,5370,43,0.93,Average
+CMP-1054,2024-06-15,6,Old Money / Aristocrat,Billboards,Article,174278,3485560,29973,1198,145,0.93,Average
+CMP-1055,2025-01-16,1,Stability Seeker,TikTok,Article,218527,10926350,91128,3645,59,1.1,Average
+CMP-1056,2023-02-27,2,Successful Family,Instagram,Article,20003,400060,3291,131,152,0.84,Average
+CMP-1057,2023-01-12,1,Strategic Investor,Billboards,Carousel,56151,1123020,12556,502,111,1.0,Average
+CMP-1058,2024-10-03,10,Global Citizen / Expat,Facebook,Short Video (Reel),77335,1546700,27630,1657,46,1.61,Successful
+CMP-1059,2024-05-04,5,Successful Family,Billboards,Single Image,121029,2420580,21209,848,142,0.98,Average
+CMP-1060,2025-02-20,2,Stability Seeker,Google Search,Lead Gen Form,18512,185120,2274,109,169,1.11,Average
+CMP-1061,2024-08-18,8,Global Citizen / Expat,LinkedIn,Lead Gen Form,35340,141360,1183,47,751,0.86,Average
+CMP-1062,2023-05-06,5,Strategic Investor,Billboards,Article,216910,4338200,45903,1836,118,0.91,Average
+CMP-1063,2024-04-28,4,Stability Seeker,LinkedIn,Short Video (Reel),153250,613000,2501,50,3065,0.6,Failed
+CMP-1064,2024-02-15,2,Old Money / Aristocrat,Billboards,Short Video (Reel),167673,3353460,38614,1544,108,1.01,Average
+CMP-1065,2025-01-24,1,Elite Tycoon,Cold Call,Carousel,224043,4480860,50043,2001,111,0.81,Average
+CMP-1066,2024-11-03,11,Successful Family,LinkedIn,Short Video (Reel),96444,385776,3439,137,703,1.05,Average
+CMP-1067,2024-02-11,2,Global Citizen / Expat,Facebook,Lead Gen Form,169102,3382040,38071,1522,111,1.17,Average
+CMP-1068,2023-07-27,7,Strategic Investor,LinkedIn,Single Image,33824,135296,1600,64,528,1.13,Average
+CMP-1069,2024-06-29,6,Elite Tycoon,TikTok,Lead Gen Form,114595,5729750,16702,167,686,0.27,Failed
+CMP-1070,2024-07-07,7,Successful Family,Instagram,Single Image,111202,2224040,18677,747,148,1.08,Average
+CMP-1071,2024-04-14,4,Successful Family,Instagram,Article,248849,4976980,42011,1680,148,1.05,Average
+CMP-1072,2024-12-20,12,Successful Family,Instagram,Article,104300,2086000,18902,756,137,0.94,Average
+CMP-1073,2024-02-10,2,Successful Family,LinkedIn,Carousel,62701,250804,2039,81,774,1.13,Average
+CMP-1074,2023-11-30,11,Old Money / Aristocrat,Cold Call,Lead Gen Form,205237,4104740,39108,1564,131,0.98,Average
+CMP-1075,2024-05-14,5,Old Money / Aristocrat,Facebook,Carousel,179605,3592100,42688,1707,105,0.86,Average
+CMP-1076,2023-10-01,10,Successful Family,TikTok,Lead Gen Form,247292,12364600,146556,5862,42,1.03,Average
+CMP-1077,2024-12-14,12,Successful Family,Facebook,Article,228689,4573780,53517,2140,106,0.94,Average
+CMP-1078,2023-09-17,9,Stability Seeker,LinkedIn,Short Video (Reel),75197,300788,1595,31,2425,0.6,Failed
+CMP-1079,2023-12-26,12,Old Money / Aristocrat,Google Search,Article,112860,1128600,9921,396,285,0.85,Average
+CMP-1080,2024-03-11,3,Elite Tycoon,Instagram,Short Video (Reel),156687,3133740,30015,1200,130,1.16,Average
+CMP-1081,2023-07-07,7,Elite Tycoon,LinkedIn,Lead Gen Form,123178,492712,10346,1034,119,2.58,Successful
+CMP-1082,2024-03-25,3,Global Citizen / Expat,LinkedIn,Article,43875,175500,1557,62,707,1.09,Average
+CMP-1083,2023-05-04,5,Stability Seeker,Google Search,Lead Gen Form,152417,1524170,15952,765,199,1.13,Average
+CMP-1084,2024-06-11,6,Successful Family,Cold Call,Short Video (Reel),144922,2898440,30082,1203,120,1.19,Average
+CMP-1085,2023-05-12,5,Successful Family,Billboards,Carousel,115455,2309100,24319,972,118,0.92,Average
+CMP-1086,2023-08-30,8,Old Money / Aristocrat,Billboards,Short Video (Reel),249570,4991400,49064,1962,127,0.82,Average
+CMP-1087,2024-12-18,12,Successful Family,LinkedIn,Carousel,83008,332032,2832,113,734,1.12,Average
+CMP-1088,2023-03-07,3,Strategic Investor,Billboards,Single Image,142876,2857520,31472,1258,113,1.06,Average
+CMP-1089,2023-10-05,10,Global Citizen / Expat,Google Search,Carousel,197440,1974400,36021,2881,68,1.67,Successful
+CMP-1090,2024-05-15,5,Stability Seeker,Facebook,Article,144437,2888740,41836,3012,47,1.72,Successful
+CMP-1091,2023-03-19,3,Elite Tycoon,Facebook,Article,28108,562160,4682,187,150,0.84,Average
+CMP-1092,2024-11-29,11,Elite Tycoon,TikTok,Carousel,195997,9799850,7851,31,6322,0.1,Failed
+CMP-1093,2025-02-17,2,Successful Family,LinkedIn,Short Video (Reel),177675,710700,6224,248,716,0.85,Average
+CMP-1094,2025-01-14,1,Strategic Investor,Instagram,Article,180953,3619060,29596,1183,152,0.84,Average
+CMP-1095,2023-04-28,4,Elite Tycoon,TikTok,Article,205307,10265350,10840,43,4774,0.12,Failed
+CMP-1096,2023-06-08,6,Successful Family,Google Search,Carousel,216152,2161520,24724,988,218,1.17,Average
+CMP-1097,2025-02-13,2,Elite Tycoon,Cold Call,Carousel,202552,4051040,35151,1406,144,1.0,Average
+CMP-1098,2024-11-30,11,Elite Tycoon,Google Search,Single Image,89446,894460,24987,2498,35,2.03,Successful
+CMP-1099,2024-09-19,9,Elite Tycoon,Google Search,Short Video (Reel),115445,1154450,61852,9277,12,6.41,Successful
+CMP-1100,2023-05-30,5,Global Citizen / Expat,Cold Call,Lead Gen Form,96304,1926080,53240,5324,18,2.81,Successful
+CMP-1101,2024-04-16,4,Strategic Investor,TikTok,Short Video (Reel),94699,4734950,50897,2035,46,0.81,Average
+CMP-1102,2024-05-27,5,Stability Seeker,Billboards,Single Image,187988,3759760,32149,1285,146,0.88,Average
+CMP-1103,2024-06-22,6,Old Money / Aristocrat,Instagram,Article,196567,3931340,45305,1812,108,1.09,Average
+CMP-1104,2023-01-10,1,Global Citizen / Expat,Facebook,Lead Gen Form,112857,2257140,23633,945,119,0.99,Average
+CMP-1105,2024-05-18,5,Elite Tycoon,Google Search,Carousel,128218,1282180,85057,12758,10,6.03,Successful
+CMP-1106,2024-03-22,3,Stability Seeker,Instagram,Carousel,158116,3162320,32054,1282,123,1.03,Average
+CMP-1107,2023-12-27,12,Old Money / Aristocrat,Facebook,Short Video (Reel),201894,4037880,40740,1629,123,0.84,Average
+CMP-1108,2024-11-22,11,Successful Family,Google Search,Lead Gen Form,229392,2293920,21788,871,263,1.04,Average
+CMP-1109,2024-12-19,12,Stability Seeker,Facebook,Short Video (Reel),191313,3826260,69195,4982,38,1.59,Successful
+CMP-1110,2024-09-09,9,Global Citizen / Expat,TikTok,Lead Gen Form,230820,11541000,261594,26159,8,2.86,Successful
+CMP-1111,2024-12-01,12,Global Citizen / Expat,Billboards,Short Video (Reel),199204,3984080,56864,3411,58,1.68,Successful
+CMP-1112,2024-08-12,8,Successful Family,Billboards,Single Image,29688,593760,6549,261,113,1.07,Average
+CMP-1113,2024-12-31,12,Old Money / Aristocrat,Google Search,Lead Gen Form,113049,1130490,13253,530,213,0.83,Average
+CMP-1114,2023-09-30,9,Stability Seeker,LinkedIn,Short Video (Reel),249745,998980,4834,96,2601,0.56,Failed
+CMP-1115,2024-10-26,10,Strategic Investor,LinkedIn,Short Video (Reel),113017,452068,4294,171,660,0.91,Average
+CMP-1116,2024-08-02,8,Strategic Investor,TikTok,Article,249423,12471150,112497,4499,55,1.15,Average
+CMP-1117,2024-11-26,11,Stability Seeker,Instagram,Short Video (Reel),182015,3640300,32445,1297,140,1.0,Average
+CMP-1118,2023-07-27,7,Strategic Investor,Facebook,Carousel,244479,4889580,45244,1809,135,1.04,Average
+CMP-1119,2024-06-11,6,Global Citizen / Expat,Google Search,Article,161654,1616540,70199,10529,15,4.62,Successful
+CMP-1120,2025-03-06,3,Global Citizen / Expat,Cold Call,Carousel,215823,4316460,40480,1619,133,0.83,Average
+CMP-1121,2023-08-26,8,Elite Tycoon,Google Search,Lead Gen Form,203380,2033800,138503,20775,9,5.3,Successful
+CMP-1122,2023-03-26,3,Strategic Investor,TikTok,Lead Gen Form,38454,1922700,20558,822,46,0.85,Average
+CMP-1123,2025-01-23,1,Old Money / Aristocrat,Facebook,Single Image,209525,4190500,46844,1873,111,1.1,Average
+CMP-1124,2023-07-30,7,Strategic Investor,Cold Call,Carousel,103161,2063219,22392,895,115,1.14,Average
+CMP-1125,2024-09-05,9,Old Money / Aristocrat,LinkedIn,Short Video (Reel),125868,503472,4724,188,669,1.02,Average
+CMP-1126,2023-02-14,2,Stability Seeker,Google Search,Carousel,158984,1589840,12772,510,311,1.02,Average
+CMP-1127,2024-02-07,2,Global Citizen / Expat,LinkedIn,Lead Gen Form,249371,997484,11963,478,521,0.98,Average
+CMP-1128,2024-09-10,9,Global Citizen / Expat,Cold Call,Single Image,187027,3740540,102441,10244,18,2.33,Successful
+CMP-1129,2024-12-11,12,Elite Tycoon,Facebook,Article,162571,3251420,33363,1334,121,0.99,Average
+CMP-1130,2023-12-03,12,Stability Seeker,TikTok,Article,157251,7862550,91528,3661,42,1.0,Average
+CMP-1131,2023-07-29,7,Strategic Investor,LinkedIn,Single Image,232672,930688,9083,363,640,1.08,Average
+CMP-1132,2024-11-19,11,Global Citizen / Expat,Cold Call,Article,125509,2510180,28926,1157,108,1.1,Average
+CMP-1133,2023-10-10,10,Old Money / Aristocrat,LinkedIn,Short Video (Reel),221166,884664,8487,339,652,1.01,Average
+CMP-1134,2025-01-22,1,Elite Tycoon,Google Search,Single Image,37349,373490,8550,855,43,2.42,Successful
+CMP-1135,2023-09-05,9,Old Money / Aristocrat,Instagram,Single Image,184114,3682280,38758,1550,118,1.02,Average
+CMP-1136,2024-12-05,12,Old Money / Aristocrat,Billboards,Single Image,85842,1716840,14735,589,145,0.87,Average
+CMP-1137,2025-01-25,1,Elite Tycoon,TikTok,Lead Gen Form,55119,2755950,2781,11,5010,0.09,Failed
+CMP-1138,2023-07-31,7,Strategic Investor,Cold Call,Article,22556,451120,4555,182,123,0.83,Average
+CMP-1139,2024-12-24,12,Elite Tycoon,Google Search,Carousel,134234,1342340,33850,3385,39,2.42,Successful
+CMP-1140,2025-02-13,2,Old Money / Aristocrat,Cold Call,Article,223115,4462300,37429,1497,149,0.87,Average
+CMP-1141,2024-05-08,5,Stability Seeker,Google Search,Single Image,240945,2409450,22599,903,266,1.09,Average
+CMP-1142,2024-07-07,7,Stability Seeker,Google Search,Article,98195,981950,9466,378,259,0.94,Average
+CMP-1143,2023-01-15,1,Successful Family,Billboards,Single Image,120953,2419060,28938,1157,104,0.9,Average
+CMP-1144,2025-01-06,1,Stability Seeker,Billboards,Carousel,53987,1079740,12047,481,112,1.09,Average
+CMP-1145,2024-12-03,12,Successful Family,Facebook,Short Video (Reel),145688,2913760,26413,1056,137,0.95,Average
+CMP-1146,2023-11-26,11,Elite Tycoon,TikTok,Lead Gen Form,91918,4595900,4029,16,5744,0.1,Failed
+CMP-1147,2024-06-10,6,Elite Tycoon,Cold Call,Lead Gen Form,77163,1543260,44683,4468,17,2.34,Successful
+CMP-1148,2024-09-09,9,Successful Family,LinkedIn,Carousel,197513,790052,7955,318,621,1.05,Average
+CMP-1149,2023-04-04,4,Strategic Investor,Cold Call,Single Image,196584,3931680,36977,1479,132,0.82,Average
+CMP-1150,2023-07-30,7,Successful Family,Instagram,Single Image,238160,4763200,42679,1707,139,0.96,Average
+CMP-1151,2023-04-12,4,Successful Family,Google Search,Article,215256,2152560,20268,810,265,1.02,Average
+CMP-1152,2023-08-20,8,Stability Seeker,Google Search,Carousel,203105,2031050,22950,918,221,1.14,Average
+CMP-1153,2024-07-11,7,Successful Family,Cold Call,Single Image,15306,306120,2999,119,128,1.09,Average
+CMP-1154,2023-09-16,9,Global Citizen / Expat,Facebook,Single Image,44164,883280,23995,2399,18,2.29,Successful
+CMP-1155,2023-09-05,9,Successful Family,LinkedIn,Lead Gen Form,221834,887336,7744,309,717,1.01,Average
+CMP-1156,2023-04-22,4,Old Money / Aristocrat,Cold Call,Short Video (Reel),135987,2719740,27374,1094,124,0.94,Average
+CMP-1157,2023-11-16,11,Successful Family,Google Search,Lead Gen Form,122260,1222600,13078,523,233,0.95,Average
+CMP-1158,2024-08-04,8,Successful Family,Cold Call,Article,113075,2261500,21199,847,133,1.14,Average
+CMP-1159,2025-01-24,1,Successful Family,Facebook,Article,68420,1368400,11395,455,150,0.82,Average
+CMP-1160,2023-06-20,6,Elite Tycoon,Cold Call,Carousel,48482,969640,26405,2640,18,2.76,Successful
+CMP-1161,2023-09-20,9,Strategic Investor,Cold Call,Article,61078,1221560,10490,419,145,1.12,Average
+CMP-1162,2024-09-08,9,Global Citizen / Expat,Billboards,Single Image,213417,4268340,90258,9025,23,2.93,Successful
+CMP-1163,2024-04-18,4,Stability Seeker,Instagram,Carousel,93635,1872700,17420,696,134,1.01,Average
+CMP-1164,2024-07-31,7,Old Money / Aristocrat,Google Search,Article,132987,1329870,14856,594,223,0.96,Average
+CMP-1165,2023-03-08,3,Stability Seeker,Billboards,Lead Gen Form,120077,2401540,27468,1318,91,0.96,Average
+CMP-1166,2024-03-09,3,Strategic Investor,Billboards,Carousel,156822,3136440,27221,1088,144,1.06,Average
+CMP-1167,2025-02-02,2,Strategic Investor,TikTok,Article,52831,2641550,22851,914,57,0.93,Average
+CMP-1168,2023-04-21,4,Global Citizen / Expat,Facebook,Single Image,227949,4558980,37507,1500,151,0.85,Average
+CMP-1169,2023-01-22,1,Successful Family,Instagram,Single Image,183112,3662240,34903,1396,131,0.96,Average
+CMP-1170,2025-01-25,1,Elite Tycoon,Billboards,Single Image,199726,3994520,99462,9946,20,2.52,Successful
+CMP-1171,2024-07-24,7,Elite Tycoon,Cold Call,Lead Gen Form,122396,2447920,55289,5528,22,2.87,Successful
+CMP-1172,2024-04-21,4,Global Citizen / Expat,LinkedIn,Article,49870,199480,2223,88,566,0.94,Average
+CMP-1173,2024-10-09,10,Successful Family,LinkedIn,Short Video (Reel),237830,951320,7647,305,779,1.19,Average
+CMP-1174,2024-02-27,2,Elite Tycoon,Billboards,Short Video (Reel),131353,2627060,67406,6740,19,2.61,Successful
+CMP-1175,2024-12-30,12,Successful Family,LinkedIn,Lead Gen Form,125733,502932,4593,183,687,0.92,Average
+CMP-1176,2023-10-29,10,Strategic Investor,LinkedIn,Short Video (Reel),164273,657092,5861,234,702,1.13,Average
+CMP-1177,2023-08-13,8,Successful Family,Google Search,Single Image,89511,895110,9109,364,245,1.04,Average
+CMP-1178,2024-01-22,1,Stability Seeker,Google Search,Single Image,136958,1369580,14998,599,228,1.11,Average
+CMP-1179,2024-03-07,3,Elite Tycoon,TikTok,Article,163333,8166650,9189,36,4537,0.08,Failed
+CMP-1180,2023-11-10,11,Global Citizen / Expat,Cold Call,Single Image,135079,2701580,23623,944,143,0.97,Average
+CMP-1181,2023-04-07,4,Global Citizen / Expat,Cold Call,Lead Gen Form,192384,3847680,36762,1470,130,0.84,Average
+CMP-1182,2023-04-10,4,Stability Seeker,LinkedIn,Single Image,155202,620808,3028,60,2586,0.58,Failed
+CMP-1183,2023-10-08,10,Elite Tycoon,Facebook,Lead Gen Form,22006,440120,3768,150,146,1.02,Average
+CMP-1184,2023-11-28,11,Old Money / Aristocrat,Instagram,Article,198676,3973520,40717,1628,122,0.89,Average
+CMP-1185,2024-06-13,6,Global Citizen / Expat,Facebook,Single Image,79119,1582380,39532,3953,20,2.26,Successful
+CMP-1186,2023-07-18,7,Old Money / Aristocrat,TikTok,Single Image,78758,3937900,31979,1279,61,1.15,Average
+CMP-1187,2024-11-13,11,Elite Tycoon,Cold Call,Carousel,142162,2843240,23427,937,151,0.93,Average
+CMP-1188,2023-05-28,5,Elite Tycoon,Cold Call,Article,85569,1711380,35559,3555,24,2.59,Successful
+CMP-1189,2023-06-01,6,Strategic Investor,Instagram,Short Video (Reel),32582,651640,5448,217,150,1.01,Average
+CMP-1190,2023-06-19,6,Old Money / Aristocrat,LinkedIn,Single Image,91321,365284,3765,150,608,0.86,Average
+CMP-1191,2024-05-14,5,Successful Family,Billboards,Short Video (Reel),151854,3037080,30526,1221,124,0.82,Average
+CMP-1192,2024-03-11,3,Global Citizen / Expat,Cold Call,Short Video (Reel),36689,733780,13173,790,46,1.35,Average
+CMP-1193,2023-10-20,10,Stability Seeker,Google Search,Article,130799,1307990,14505,580,225,0.92,Average
+CMP-1194,2023-12-02,12,Elite Tycoon,TikTok,Lead Gen Form,183101,9155050,9112,36,5086,0.11,Failed
+CMP-1195,2024-08-10,8,Global Citizen / Expat,Billboards,Single Image,181232,3624640,106779,10677,16,2.95,Successful
+CMP-1196,2025-03-05,3,Stability Seeker,Google Search,Article,68773,687730,8233,329,209,0.97,Average
+CMP-1197,2024-01-22,1,Stability Seeker,Facebook,Lead Gen Form,248103,4962060,96470,8335,29,2.21,Successful
+CMP-1198,2023-04-09,4,Elite Tycoon,Instagram,Lead Gen Form,182911,3658220,31996,1279,143,0.92,Average
+CMP-1199,2023-02-03,2,Global Citizen / Expat,Google Search,Lead Gen Form,89571,895710,16366,1309,68,1.61,Successful
+CMP-1200,2025-01-01,1,Stability Seeker,Instagram,Carousel,141888,2837760,29647,1185,119,0.97,Average
+CMP-1201,2024-02-07,2,Old Money / Aristocrat,Facebook,Short Video (Reel),226446,4528920,53453,2138,105,1.08,Average
+CMP-1202,2023-09-27,9,Elite Tycoon,Google Search,Short Video (Reel),16339,163390,8605,1290,12,6.01,Successful
+CMP-1203,2024-08-28,8,Elite Tycoon,TikTok,Single Image,41825,2091250,5367,53,789,0.25,Failed
+CMP-1204,2023-03-29,3,Successful Family,Facebook,Article,122322,2446440,22606,904,135,1.16,Average
+CMP-1205,2023-03-12,3,Global Citizen / Expat,TikTok,Lead Gen Form,196705,9835250,95546,3821,51,0.9,Average
+CMP-1206,2024-11-25,11,Global Citizen / Expat,Billboards,Carousel,49312,986240,11759,470,104,1.0,Average
+CMP-1207,2023-09-05,9,Global Citizen / Expat,Billboards,Lead Gen Form,115129,2302580,56658,5665,20,2.22,Successful
+CMP-1208,2024-09-25,9,Successful Family,Instagram,Short Video (Reel),44831,896620,8745,349,128,0.94,Average
+CMP-1209,2023-07-22,7,Elite Tycoon,Cold Call,Article,218208,4364160,129913,12991,16,2.41,Successful
+CMP-1210,2023-03-31,3,Stability Seeker,TikTok,Single Image,238150,11907500,108920,4356,54,0.91,Average
+CMP-1211,2023-04-13,4,Elite Tycoon,TikTok,Article,52498,2624900,2568,10,5249,0.12,Failed
+CMP-1212,2024-05-19,5,Global Citizen / Expat,Cold Call,Single Image,217623,4352460,126531,12653,17,2.6,Successful
+CMP-1213,2024-08-11,8,Strategic Investor,Instagram,Single Image,174050,3481000,39436,1577,110,1.17,Average
+CMP-1214,2024-02-26,2,Strategic Investor,Billboards,Carousel,81224,1624480,17227,689,117,1.13,Average
+CMP-1215,2024-05-11,5,Stability Seeker,Billboards,Carousel,141197,2823940,32728,1309,107,0.82,Average
+CMP-1216,2025-02-08,2,Global Citizen / Expat,Cold Call,Lead Gen Form,188981,3779620,39159,1566,120,0.86,Average
+CMP-1217,2025-03-09,3,Stability Seeker,Google Search,Lead Gen Form,194620,1946200,19425,932,208,1.26,Average
+CMP-1218,2023-03-09,3,Elite Tycoon,TikTok,Short Video (Reel),166997,8349850,8940,35,4771,0.11,Failed
+CMP-1219,2023-05-20,5,Stability Seeker,Facebook,Short Video (Reel),118164,2363280,40967,2949,40,1.54,Successful
+CMP-1220,2025-01-16,1,Old Money / Aristocrat,Facebook,Short Video (Reel),48645,972900,10889,435,111,0.9,Average
+CMP-1221,2024-07-20,7,Elite Tycoon,TikTok,Short Video (Reel),38571,1928550,4389,43,897,0.3,Failed
+CMP-1222,2025-02-03,2,Old Money / Aristocrat,Facebook,Carousel,48684,973680,8306,332,146,0.97,Average
+CMP-1223,2024-05-08,5,Elite Tycoon,TikTok,Single Image,238843,11942150,27387,273,874,0.22,Failed
+CMP-1224,2024-04-13,4,Successful Family,TikTok,Article,203966,10198300,103022,4120,49,0.86,Average
+CMP-1225,2023-07-27,7,Old Money / Aristocrat,LinkedIn,Article,219653,878612,8527,341,644,1.05,Average
+CMP-1226,2023-01-02,1,Successful Family,TikTok,Carousel,149295,7464750,73481,2939,50,0.9,Average
+CMP-1227,2024-04-10,4,Old Money / Aristocrat,Instagram,Carousel,201974,4039480,34833,1393,144,0.93,Average
+CMP-1228,2024-05-20,5,Strategic Investor,Facebook,Short Video (Reel),136272,2725440,27747,1109,122,0.98,Average
+CMP-1229,2024-11-12,11,Elite Tycoon,Google Search,Article,215621,2156210,63997,6399,33,2.74,Successful
+CMP-1230,2023-08-14,8,Stability Seeker,LinkedIn,Single Image,97204,388816,1945,38,2558,0.51,Failed
+CMP-1231,2025-01-24,1,Old Money / Aristocrat,TikTok,Single Image,174277,8713850,83566,3342,52,1.01,Average
+CMP-1232,2024-10-19,10,Old Money / Aristocrat,TikTok,Short Video (Reel),76705,3835250,36207,1448,52,1.02,Average
+CMP-1233,2025-01-24,1,Successful Family,Billboards,Single Image,138232,2764640,24482,979,141,1.17,Average
+CMP-1234,2023-12-01,12,Successful Family,Facebook,Short Video (Reel),228311,4566220,46042,1841,124,0.87,Average
+CMP-1235,2025-02-04,2,Stability Seeker,Billboards,Lead Gen Form,147503,2950060,28337,1360,108,1.37,Average
+CMP-1236,2024-11-23,11,Old Money / Aristocrat,Google Search,Lead Gen Form,104001,1040010,12477,499,208,0.87,Average
+CMP-1237,2024-07-13,7,Elite Tycoon,Google Search,Short Video (Reel),53475,534750,35133,5269,10,7.12,Successful
+CMP-1238,2023-08-09,8,Strategic Investor,Facebook,Article,159593,3191860,27109,1084,147,1.12,Average
+CMP-1239,2023-06-21,6,Successful Family,Facebook,Short Video (Reel),38605,772100,6961,278,138,0.81,Average
+CMP-1240,2023-01-29,1,Global Citizen / Expat,LinkedIn,Article,51618,206472,2148,85,607,0.96,Average
+CMP-1241,2024-03-17,3,Stability Seeker,Google Search,Article,163373,1633730,13833,553,295,1.01,Average
+CMP-1242,2024-05-06,5,Old Money / Aristocrat,LinkedIn,Short Video (Reel),72373,289492,3070,122,593,1.04,Average
+CMP-1243,2024-06-06,6,Stability Seeker,LinkedIn,Lead Gen Form,140373,561492,3495,83,1691,0.65,Failed
+CMP-1244,2023-07-06,7,Elite Tycoon,Cold Call,Short Video (Reel),209966,4199320,121421,12142,17,2.64,Successful
+CMP-1245,2024-09-21,9,Strategic Investor,Instagram,Lead Gen Form,43455,869100,8582,343,126,0.88,Average
+CMP-1246,2024-06-02,6,Elite Tycoon,Instagram,Carousel,104541,2090820,42684,4268,24,2.15,Successful
+CMP-1247,2024-02-13,2,Global Citizen / Expat,TikTok,Short Video (Reel),213752,10687600,176627,10597,20,1.72,Successful
+CMP-1248,2024-01-26,1,Successful Family,Facebook,Article,105743,2114860,19129,765,138,0.81,Average
+CMP-1249,2023-09-01,9,Global Citizen / Expat,Billboards,Article,164815,3296300,88285,8828,18,2.98,Successful
+CMP-1250,2024-05-10,5,Elite Tycoon,Google Search,Lead Gen Form,163087,1630870,88200,13230,12,5.36,Successful
+CMP-1251,2023-03-28,3,Old Money / Aristocrat,TikTok,Carousel,107058,5352900,42993,1719,62,0.93,Average
+CMP-1252,2024-02-09,2,Global Citizen / Expat,Cold Call,Short Video (Reel),111787,2235740,28837,1730,64,1.4,Average
+CMP-1253,2025-01-19,1,Elite Tycoon,TikTok,Single Image,206875,10343750,9926,39,5304,0.1,Failed
+CMP-1254,2024-07-07,7,Successful Family,Facebook,Carousel,126161,2523220,23819,952,132,0.88,Average
+CMP-1255,2023-08-05,8,Successful Family,Cold Call,Article,173574,3471480,30387,1215,142,1.18,Average
+CMP-1256,2024-02-22,2,Elite Tycoon,TikTok,Short Video (Reel),210001,10500050,8880,35,6000,0.09,Failed
+CMP-1257,2024-03-29,3,Stability Seeker,Cold Call,Lead Gen Form,120228,2404560,57369,4956,24,2.35,Successful
+CMP-1258,2024-08-23,8,Successful Family,Facebook,Lead Gen Form,103092,2061840,20947,837,123,0.97,Average
+CMP-1259,2023-03-20,3,Strategic Investor,TikTok,Article,135887,6794350,68182,2727,49,0.97,Average
+CMP-1260,2023-06-19,6,Elite Tycoon,Facebook,Single Image,233557,4671140,138695,13869,16,2.14,Successful
+CMP-1261,2025-02-26,2,Elite Tycoon,LinkedIn,Lead Gen Form,23043,92172,2657,265,86,2.59,Successful
+CMP-1262,2024-04-08,4,Strategic Investor,TikTok,Lead Gen Form,78233,3911650,44277,1771,44,1.04,Average
+CMP-1263,2024-09-15,9,Successful Family,LinkedIn,Single Image,83751,335004,3070,122,686,1.02,Average
+CMP-1264,2023-06-15,6,Old Money / Aristocrat,Instagram,Lead Gen Form,47073,941460,9987,399,117,1.17,Average
+CMP-1265,2023-06-18,6,Successful Family,Instagram,Lead Gen Form,71736,1434720,12903,516,139,0.89,Average
+CMP-1266,2024-06-08,6,Strategic Investor,LinkedIn,Article,188412,753648,8306,332,567,0.88,Average
+CMP-1267,2024-11-02,11,Elite Tycoon,Google Search,Article,152826,1528260,44831,4483,34,2.4,Successful
+CMP-1268,2023-05-28,5,Elite Tycoon,Facebook,Lead Gen Form,163931,3278620,66141,6614,24,2.13,Successful
+CMP-1269,2023-06-15,6,Strategic Investor,Google Search,Article,29214,292140,3212,128,228,0.84,Average
+CMP-1270,2024-05-31,5,Global Citizen / Expat,TikTok,Carousel,15830,791500,21468,2146,7,2.48,Successful
+CMP-1271,2023-05-27,5,Old Money / Aristocrat,TikTok,Short Video (Reel),172333,8616650,69325,2773,62,1.18,Average
+CMP-1272,2023-10-11,10,Elite Tycoon,Google Search,Article,115365,1153650,31471,3147,36,2.76,Successful
+CMP-1273,2024-04-02,4,Global Citizen / Expat,Billboards,Lead Gen Form,100845,2016900,17049,681,148,0.85,Average
+CMP-1274,2024-04-15,4,Elite Tycoon,Facebook,Short Video (Reel),153241,3064820,25122,1004,152,1.14,Average
+CMP-1275,2024-09-28,9,Old Money / Aristocrat,TikTok,Article,64027,3201350,27482,1099,58,0.97,Average
+CMP-1276,2024-05-18,5,Strategic Investor,Google Search,Article,124699,1246990,13135,525,237,1.1,Average
+CMP-1277,2024-02-21,2,Global Citizen / Expat,TikTok,Lead Gen Form,158900,7945000,64588,2583,61,1.0,Average
+CMP-1278,2023-12-14,12,Old Money / Aristocrat,TikTok,Short Video (Reel),238893,11944650,121707,4868,49,0.83,Average
+CMP-1279,2024-09-23,9,Strategic Investor,Billboards,Short Video (Reel),57690,1153800,13452,538,107,0.93,Average
+CMP-1280,2023-09-07,9,Old Money / Aristocrat,TikTok,Article,204016,10200800,112490,4499,45,1.03,Average
+CMP-1281,2023-07-01,7,Global Citizen / Expat,Billboards,Carousel,217554,4351080,106279,10627,20,2.1,Successful
+CMP-1282,2024-07-04,7,Global Citizen / Expat,Instagram,Short Video (Reel),17061,341220,30436,4565,3,7.5,Successful
+CMP-1283,2023-07-16,7,Strategic Investor,LinkedIn,Article,92740,370960,4027,161,576,1.08,Average
+CMP-1284,2025-02-12,2,Global Citizen / Expat,LinkedIn,Short Video (Reel),210407,841628,13110,786,267,1.72,Successful
+CMP-1285,2024-08-14,8,Old Money / Aristocrat,Instagram,Lead Gen Form,39860,797200,9286,371,107,1.19,Average
+CMP-1286,2024-08-31,8,Global Citizen / Expat,Google Search,Carousel,90357,903570,44637,6695,13,5.01,Successful
+CMP-1287,2023-04-20,4,Old Money / Aristocrat,Instagram,Lead Gen Form,45188,903760,10804,432,104,1.09,Average
+CMP-1288,2023-03-27,3,Successful Family,LinkedIn,Lead Gen Form,183087,732348,7095,283,646,0.89,Average
+CMP-1289,2023-08-31,8,Strategic Investor,Cold Call,Short Video (Reel),151484,3029680,26929,1077,140,0.98,Average
+CMP-1290,2024-09-29,9,Global Citizen / Expat,Instagram,Single Image,198147,3962940,201477,30221,6,5.24,Successful
+CMP-1291,2023-10-24,10,Successful Family,Facebook,Short Video (Reel),127804,2556080,28328,1133,112,1.04,Average
+CMP-1292,2024-10-21,10,Strategic Investor,TikTok,Single Image,144171,7208550,61958,2478,58,1.11,Average
+CMP-1293,2024-03-18,3,Stability Seeker,Facebook,Short Video (Reel),229370,4587400,99069,7132,32,2.12,Successful
+CMP-1294,2024-09-21,9,Global Citizen / Expat,Facebook,Single Image,73061,1461220,32094,3209,22,2.2,Successful
+CMP-1295,2023-02-10,2,Global Citizen / Expat,Google Search,Lead Gen Form,155234,1552340,29585,2366,65,2.25,Successful
+CMP-1296,2023-01-17,1,Successful Family,Cold Call,Single Image,137707,2754140,29239,1169,117,0.83,Average
+CMP-1297,2024-11-16,11,Strategic Investor,Billboards,Lead Gen Form,193941,3878820,32998,1319,147,0.85,Average
+CMP-1298,2024-05-14,5,Successful Family,TikTok,Lead Gen Form,207999,10399950,86985,3479,59,0.85,Average
+CMP-1299,2024-11-18,11,Elite Tycoon,TikTok,Carousel,243775,12188750,13096,52,4687,0.08,Failed
+CMP-1300,2024-04-15,4,Successful Family,Cold Call,Single Image,238013,4760260,39148,1565,152,0.96,Average
+CMP-1301,2024-05-23,5,Strategic Investor,Google Search,Carousel,213979,2139790,21992,879,243,0.84,Average
+CMP-1302,2023-09-13,9,Stability Seeker,Google Search,Lead Gen Form,105945,1059450,10797,518,204,1.13,Average
+CMP-1303,2023-01-01,1,Successful Family,LinkedIn,Article,152271,609084,6189,247,616,0.91,Average
+CMP-1304,2024-03-07,3,Strategic Investor,Facebook,Article,76035,1520700,12292,491,154,0.85,Average
+CMP-1305,2024-12-21,12,Old Money / Aristocrat,Cold Call,Article,118476,2369520,23733,949,124,1.04,Average
+CMP-1306,2024-11-19,11,Global Citizen / Expat,Instagram,Single Image,163518,3270360,75571,6045,27,1.88,Successful
+CMP-1307,2024-06-29,6,Successful Family,LinkedIn,Carousel,50481,201924,2387,95,531,1.19,Average
+CMP-1308,2024-07-16,7,Successful Family,LinkedIn,Carousel,224242,896968,7517,300,747,1.17,Average
+CMP-1309,2024-08-01,8,Global Citizen / Expat,LinkedIn,Article,26144,104576,939,37,706,1.05,Average
+CMP-1310,2023-03-06,3,Stability Seeker,Facebook,Carousel,77547,1550940,25041,1802,43,1.67,Successful
+CMP-1311,2024-11-11,11,Strategic Investor,Cold Call,Short Video (Reel),139695,2793900,23265,930,150,1.16,Average
+CMP-1312,2024-05-07,5,Strategic Investor,Facebook,Short Video (Reel),64820,1296400,11147,445,145,0.9,Average
+CMP-1313,2023-08-23,8,Global Citizen / Expat,Facebook,Carousel,48172,963440,22206,2220,21,2.37,Successful
+CMP-1314,2025-01-19,1,Strategic Investor,Cold Call,Single Image,42201,844020,9077,363,116,0.87,Average
+CMP-1315,2023-12-30,12,Strategic Investor,Google Search,Single Image,136482,1364820,11076,443,308,0.91,Average
+CMP-1316,2025-02-08,2,Old Money / Aristocrat,TikTok,Single Image,232697,11634850,120884,4835,48,1.06,Average
+CMP-1317,2024-05-06,5,Elite Tycoon,LinkedIn,Lead Gen Form,199004,796016,19988,1998,99,2.36,Successful
+CMP-1318,2025-02-12,2,Successful Family,Facebook,Article,166958,3339160,37728,1509,110,1.1,Average
+CMP-1319,2023-02-07,2,Strategic Investor,TikTok,Single Image,188801,9440050,89935,3597,52,0.99,Average
+CMP-1320,2023-07-02,7,Elite Tycoon,LinkedIn,Carousel,95222,380888,9809,980,97,2.83,Successful
+CMP-1321,2023-09-17,9,Elite Tycoon,Billboards,Short Video (Reel),29423,588460,34977,5246,5,6.07,Successful
+CMP-1322,2024-08-30,8,Strategic Investor,Cold Call,Article,47446,948920,11302,452,104,1.2,Average
+CMP-1323,2024-12-18,12,Successful Family,Cold Call,Carousel,217324,4346480,50423,2016,107,1.18,Average
+CMP-1324,2024-11-29,11,Strategic Investor,TikTok,Article,103734,5186700,54207,2168,47,1.02,Average
+CMP-1325,2024-03-09,3,Elite Tycoon,TikTok,Single Image,107510,5375500,5957,23,4674,0.1,Failed
+CMP-1326,2023-06-12,6,Elite Tycoon,Google Search,Lead Gen Form,182277,1822770,124244,18636,9,7.06,Successful
+CMP-1327,2024-05-24,5,Successful Family,Instagram,Carousel,99388,1987760,17634,705,140,1.12,Average
+CMP-1328,2023-02-12,2,Successful Family,Instagram,Carousel,16648,332960,3067,122,136,1.06,Average
+CMP-1329,2024-02-17,2,Stability Seeker,Billboards,Lead Gen Form,140142,2802840,30663,1471,95,1.29,Average
+CMP-1330,2025-01-22,1,Old Money / Aristocrat,LinkedIn,Short Video (Reel),62750,251000,2072,82,765,0.84,Average
+CMP-1331,2025-02-26,2,Stability Seeker,LinkedIn,Lead Gen Form,72284,289136,1994,47,1537,0.72,Average
+CMP-1332,2024-05-24,5,Successful Family,Cold Call,Lead Gen Form,91650,1833000,21566,862,106,0.86,Average
+CMP-1333,2023-08-24,8,Global Citizen / Expat,Instagram,Short Video (Reel),87008,1740160,150643,22596,3,6.94,Successful
+CMP-1334,2024-05-21,5,Old Money / Aristocrat,Billboards,Lead Gen Form,24253,485060,5302,212,114,1.06,Average
+CMP-1335,2024-09-02,9,Stability Seeker,Facebook,Single Image,70668,1413360,27250,1962,36,1.48,Average
+CMP-1336,2024-06-16,6,Old Money / Aristocrat,LinkedIn,Short Video (Reel),223229,892916,9644,385,579,1.07,Average
+CMP-1337,2023-11-21,11,Stability Seeker,TikTok,Article,139712,6985600,57559,2302,60,0.94,Average
+CMP-1338,2023-12-25,12,Strategic Investor,Google Search,Carousel,223388,2233880,19082,763,292,0.85,Average
+CMP-1339,2023-12-14,12,Elite Tycoon,Facebook,Short Video (Reel),109443,2188860,21839,873,125,1.15,Average
+CMP-1340,2025-01-09,1,Global Citizen / Expat,Instagram,Article,70164,1403280,27779,2222,31,1.86,Successful
+CMP-1341,2023-10-05,10,Successful Family,Billboards,Lead Gen Form,176977,3539540,38942,1557,113,1.08,Average
+CMP-1342,2024-01-30,1,Old Money / Aristocrat,Instagram,Short Video (Reel),148615,2972300,28819,1152,129,0.93,Average
+CMP-1343,2023-06-08,6,Stability Seeker,LinkedIn,Article,138621,554484,3274,65,2132,0.5,Failed
+CMP-1344,2023-06-10,6,Successful Family,Instagram,Short Video (Reel),237551,4751020,39664,1586,149,1.16,Average
+CMP-1345,2025-01-21,1,Elite Tycoon,Billboards,Single Image,154868,3097360,91116,9111,16,2.94,Successful
+CMP-1346,2024-01-29,1,Strategic Investor,TikTok,Carousel,150956,7547800,61615,2464,61,1.1,Average
+CMP-1347,2023-06-02,6,Old Money / Aristocrat,Facebook,Single Image,86042,1720840,14201,568,151,0.91,Average
+CMP-1348,2023-04-05,4,Global Citizen / Expat,Cold Call,Lead Gen Form,102004,2040080,16577,663,153,0.9,Average
+CMP-1349,2023-08-15,8,Old Money / Aristocrat,Cold Call,Single Image,64497,1289940,15234,609,105,0.82,Average
+CMP-1350,2024-02-13,2,Elite Tycoon,Facebook,Lead Gen Form,112955,2259100,20747,829,136,1.03,Average
+CMP-1351,2025-03-02,3,Elite Tycoon,LinkedIn,Short Video (Reel),24233,96932,2456,245,98,2.72,Successful
+CMP-1352,2023-10-01,10,Successful Family,Cold Call,Single Image,125112,2502240,21372,854,146,1.08,Average
+CMP-1353,2023-03-24,3,Global Citizen / Expat,Cold Call,Short Video (Reel),126175,2523500,31378,1882,67,1.6,Successful
+CMP-1354,2023-09-19,9,Old Money / Aristocrat,Cold Call,Short Video (Reel),200420,4008400,38758,1550,129,1.14,Average
+CMP-1355,2024-09-07,9,Old Money / Aristocrat,Cold Call,Single Image,148518,2970360,27090,1083,137,1.1,Average
+CMP-1356,2024-10-25,10,Old Money / Aristocrat,Facebook,Lead Gen Form,207303,4146060,43848,1753,118,1.13,Average
+CMP-1357,2025-02-18,2,Old Money / Aristocrat,Facebook,Article,17196,343920,3543,141,121,1.12,Average
+CMP-1358,2024-05-10,5,Global Citizen / Expat,LinkedIn,Single Image,241249,964996,10005,400,603,1.11,Average
+CMP-1359,2023-06-13,6,Stability Seeker,Cold Call,Carousel,193544,3870880,78070,5621,34,1.59,Successful
+CMP-1360,2023-02-02,2,Strategic Investor,Cold Call,Article,115070,2301400,21091,843,136,1.07,Average
+CMP-1361,2023-02-16,2,Strategic Investor,TikTok,Article,245277,12263850,109279,4371,56,0.91,Average
+CMP-1362,2023-07-31,7,Old Money / Aristocrat,LinkedIn,Short Video (Reel),146550,586200,6326,253,579,1.09,Average
+CMP-1363,2024-11-19,11,Elite Tycoon,Google Search,Article,205488,2054880,46089,4608,44,2.08,Successful
+CMP-1364,2023-03-31,3,Successful Family,Instagram,Carousel,118188,2363760,20564,822,143,0.97,Average
+CMP-1365,2024-07-28,7,Stability Seeker,Google Search,Article,180858,1808580,20383,815,221,0.99,Average
+CMP-1366,2023-03-16,3,Old Money / Aristocrat,Instagram,Short Video (Reel),84012,1680240,15179,607,138,0.91,Average
+CMP-1367,2023-05-20,5,Successful Family,Facebook,Article,94463,1889260,18972,758,124,0.98,Average
+CMP-1368,2024-05-17,5,Elite Tycoon,Facebook,Short Video (Reel),98386,1967720,54441,5444,18,2.43,Successful
+CMP-1369,2023-04-06,4,Stability Seeker,Cold Call,Short Video (Reel),94345,1886900,32540,2342,40,1.92,Successful
+CMP-1370,2025-02-19,2,Old Money / Aristocrat,Instagram,Single Image,107049,2140980,23330,933,114,1.19,Average
+CMP-1371,2024-03-04,3,Stability Seeker,Cold Call,Short Video (Reel),75608,1512160,26291,1892,39,1.8,Successful
+CMP-1372,2025-02-07,2,Successful Family,Facebook,Article,191133,3822660,36075,1443,132,1.12,Average
+CMP-1373,2023-05-05,5,Strategic Investor,Google Search,Article,15708,157080,1824,72,218,1.15,Average
+CMP-1374,2023-11-16,11,Global Citizen / Expat,Cold Call,Short Video (Reel),105749,2114980,37354,2241,47,1.28,Average
+CMP-1375,2023-03-03,3,Global Citizen / Expat,Google Search,Lead Gen Form,83002,830020,18634,1490,55,2.15,Successful
+CMP-1376,2023-01-10,1,Global Citizen / Expat,Instagram,Lead Gen Form,46668,933360,18481,1478,31,1.72,Successful
+CMP-1377,2024-12-18,12,Old Money / Aristocrat,LinkedIn,Short Video (Reel),28342,113368,1046,41,691,0.82,Average
+CMP-1378,2023-03-13,3,Global Citizen / Expat,Billboards,Single Image,147253,2945060,32157,1286,114,1.11,Average
+CMP-1379,2023-05-08,5,Elite Tycoon,LinkedIn,Carousel,189372,757488,17433,1743,108,2.25,Successful
+CMP-1380,2023-09-24,9,Old Money / Aristocrat,Facebook,Single Image,176354,3527080,37132,1485,118,0.8,Average
+CMP-1381,2025-02-28,2,Global Citizen / Expat,Instagram,Article,154050,3081000,52006,4160,37,1.83,Successful
+CMP-1382,2023-12-25,12,Stability Seeker,Facebook,Single Image,209363,4187260,81300,5853,35,1.83,Successful
+CMP-1383,2024-01-18,1,Elite Tycoon,Billboards,Article,187874,3757480,91869,9186,20,2.96,Successful
+CMP-1384,2023-10-07,10,Stability Seeker,LinkedIn,Short Video (Reel),182247,728988,4319,86,2119,0.59,Failed
+CMP-1385,2024-02-24,2,Elite Tycoon,LinkedIn,Short Video (Reel),44162,176648,5239,523,84,2.86,Successful
+CMP-1386,2025-03-06,3,Successful Family,Cold Call,Article,66651,1333020,14364,574,116,0.95,Average
+CMP-1387,2024-02-04,2,Strategic Investor,LinkedIn,Article,95039,380156,3851,154,617,0.8,Average
+CMP-1388,2023-05-12,5,Successful Family,Cold Call,Single Image,165276,3305520,29190,1167,141,0.88,Average
+CMP-1389,2023-09-22,9,Global Citizen / Expat,LinkedIn,Short Video (Reel),149560,598240,9977,598,250,1.47,Average
+CMP-1390,2023-08-10,8,Strategic Investor,LinkedIn,Article,174363,697452,7433,297,587,1.16,Average
+CMP-1391,2023-05-30,5,Old Money / Aristocrat,Google Search,Article,230201,2302010,24126,965,238,0.85,Average
+CMP-1392,2024-08-11,8,Elite Tycoon,LinkedIn,Carousel,29831,119324,2524,252,118,2.96,Successful
+CMP-1393,2024-09-16,9,Stability Seeker,Billboards,Short Video (Reel),108038,2160760,21814,872,123,1.14,Average
+CMP-1394,2024-06-30,6,Stability Seeker,TikTok,Short Video (Reel),109363,5468150,54275,2171,50,0.82,Average
+CMP-1395,2025-02-15,2,Stability Seeker,Cold Call,Single Image,155042,3100840,46247,3329,46,1.79,Successful
+CMP-1396,2023-04-26,4,Stability Seeker,Facebook,Short Video (Reel),166176,3323520,66457,4784,34,2.14,Successful
+CMP-1397,2024-03-27,3,Successful Family,Billboards,Single Image,236276,4725520,46089,1843,128,0.89,Average
+CMP-1398,2023-08-01,8,Global Citizen / Expat,Cold Call,Short Video (Reel),71233,1424660,56353,8452,8,3.54,Successful
+CMP-1399,2024-12-01,12,Old Money / Aristocrat,Instagram,Lead Gen Form,218984,4379680,52179,2087,104,1.12,Average
+CMP-1400,2023-12-08,12,Successful Family,LinkedIn,Single Image,23709,94836,1036,41,578,0.95,Average
+CMP-1401,2024-08-30,8,Old Money / Aristocrat,Google Search,Single Image,60015,600150,4801,192,312,0.89,Average
+CMP-1402,2023-10-16,10,Stability Seeker,Instagram,Short Video (Reel),65381,1307620,12866,514,127,1.12,Average
+CMP-1403,2025-02-14,2,Elite Tycoon,LinkedIn,Carousel,200352,801408,18114,1811,110,2.65,Successful
+CMP-1404,2025-01-26,1,Stability Seeker,Google Search,Lead Gen Form,204724,2047240,28396,1363,150,1.15,Average
+CMP-1405,2024-04-06,4,Stability Seeker,Google Search,Article,26497,264970,2878,115,230,0.94,Average
+CMP-1406,2023-08-05,8,Elite Tycoon,LinkedIn,Single Image,177574,710296,20996,2099,84,2.74,Successful
+CMP-1407,2024-11-10,11,Elite Tycoon,TikTok,Short Video (Reel),91982,4599100,5339,21,4380,0.1,Failed
+CMP-1408,2023-01-01,1,Strategic Investor,Instagram,Carousel,88359,1767180,16134,645,136,0.99,Average
+CMP-1409,2023-11-07,11,Elite Tycoon,TikTok,Short Video (Reel),124052,6202600,5599,22,5638,0.12,Failed
+CMP-1410,2024-01-30,1,Strategic Investor,Google Search,Short Video (Reel),176110,1761100,16814,672,262,0.89,Average
+CMP-1411,2024-08-09,8,Old Money / Aristocrat,Google Search,Carousel,154573,1545730,16269,650,237,0.96,Average
+CMP-1412,2023-01-13,1,Elite Tycoon,TikTok,Single Image,65723,3286150,2814,11,5974,0.11,Failed
+CMP-1413,2024-12-19,12,Old Money / Aristocrat,LinkedIn,Single Image,178011,712044,6881,275,647,1.04,Average
+CMP-1414,2024-12-20,12,Global Citizen / Expat,Google Search,Article,56990,569900,13605,1088,52,1.91,Successful
+CMP-1415,2023-03-27,3,Global Citizen / Expat,Billboards,Article,118255,2365100,21081,843,140,1.02,Average
+CMP-1416,2024-05-20,5,Successful Family,LinkedIn,Short Video (Reel),18269,73076,658,26,702,0.9,Average
+CMP-1417,2023-01-06,1,Elite Tycoon,Google Search,Article,54062,540620,13354,1335,40,2.15,Successful
+CMP-1418,2023-07-28,7,Old Money / Aristocrat,Cold Call,Article,125521,2510420,29578,1183,106,0.99,Average
+CMP-1419,2023-02-20,2,Successful Family,Facebook,Short Video (Reel),247326,4946520,54686,2187,113,0.92,Average
+CMP-1420,2024-02-13,2,Old Money / Aristocrat,Billboards,Single Image,221705,4434100,37424,1496,148,1.18,Average
+CMP-1421,2024-10-04,10,Stability Seeker,Instagram,Carousel,66679,1333580,14957,598,111,1.18,Average
+CMP-1422,2024-06-21,6,Old Money / Aristocrat,Facebook,Lead Gen Form,163506,3270120,35123,1404,116,1.0,Average
+CMP-1423,2025-02-05,2,Global Citizen / Expat,Billboards,Article,21963,439260,3793,151,145,0.97,Average
+CMP-1424,2023-04-02,4,Successful Family,Facebook,Short Video (Reel),85569,1711380,20254,810,105,1.16,Average
+CMP-1425,2023-10-26,10,Global Citizen / Expat,Billboards,Carousel,58114,1162280,12087,483,120,0.96,Average
+CMP-1426,2025-01-03,1,Strategic Investor,Cold Call,Article,182509,3650180,29407,1176,155,1.12,Average
+CMP-1427,2024-05-31,5,Strategic Investor,TikTok,Carousel,172354,8617700,92716,3708,46,1.12,Average
+CMP-1428,2025-01-13,1,Old Money / Aristocrat,Google Search,Lead Gen Form,167924,1679240,15930,637,263,0.9,Average
+CMP-1429,2024-06-05,6,Successful Family,Google Search,Short Video (Reel),154147,1541470,17390,695,221,1.12,Average
+CMP-1430,2023-05-10,5,Successful Family,LinkedIn,Article,146881,587524,5802,232,633,1.11,Average
+CMP-1431,2023-12-30,12,Old Money / Aristocrat,Billboards,Lead Gen Form,130827,2616540,24131,965,135,0.89,Average
+CMP-1432,2024-10-10,10,Strategic Investor,TikTok,Short Video (Reel),94306,4715300,52413,2096,44,0.84,Average
+CMP-1433,2023-04-10,4,Stability Seeker,Facebook,Single Image,24674,493480,8155,587,42,1.77,Successful
+CMP-1434,2023-04-09,4,Global Citizen / Expat,TikTok,Single Image,31299,1564950,15477,619,50,1.11,Average
+CMP-1435,2025-02-10,2,Strategic Investor,LinkedIn,Short Video (Reel),174737,698948,7957,318,549,1.02,Average
+CMP-1436,2024-03-04,3,Stability Seeker,Instagram,Single Image,248313,4966260,46102,1844,134,0.91,Average
+CMP-1437,2024-12-14,12,Global Citizen / Expat,Billboards,Short Video (Reel),66489,1329780,21630,1297,51,1.79,Successful
+CMP-1438,2023-09-02,9,Elite Tycoon,LinkedIn,Lead Gen Form,95709,382836,8601,860,111,2.89,Successful
+CMP-1439,2023-03-21,3,Global Citizen / Expat,Cold Call,Single Image,177323,3546460,36889,1475,120,0.85,Average
+CMP-1440,2023-12-05,12,Elite Tycoon,TikTok,Carousel,83570,4178500,4713,18,4642,0.12,Failed
+CMP-1441,2023-04-30,4,Successful Family,Google Search,Short Video (Reel),124706,1247060,10401,416,299,0.94,Average
+CMP-1442,2023-01-04,1,Global Citizen / Expat,LinkedIn,Article,149292,597168,6808,272,548,1.08,Average
+CMP-1443,2025-02-03,2,Stability Seeker,Billboards,Carousel,61697,1233940,11553,462,133,0.81,Average
+CMP-1444,2025-01-19,1,Global Citizen / Expat,Billboards,Short Video (Reel),98211,1964220,27758,1665,58,1.77,Successful
+CMP-1445,2024-07-06,7,Global Citizen / Expat,Billboards,Single Image,55530,1110600,24835,2483,22,2.12,Successful
+CMP-1446,2023-02-02,2,Successful Family,Billboards,Single Image,25227,504540,4387,175,144,1.15,Average
+CMP-1447,2024-04-15,4,Successful Family,Cold Call,Short Video (Reel),39303,786060,7515,300,131,0.9,Average
+CMP-1448,2023-10-03,10,Old Money / Aristocrat,Billboards,Short Video (Reel),177944,3558880,32365,1294,137,1.14,Average
+CMP-1449,2025-01-16,1,Elite Tycoon,TikTok,Single Image,141791,7089550,7824,31,4573,0.12,Failed
+CMP-1450,2023-09-15,9,Stability Seeker,TikTok,Carousel,17643,882150,8483,339,52,1.03,Average
+CMP-1451,2024-04-02,4,Global Citizen / Expat,Google Search,Carousel,67598,675980,15248,1219,55,1.73,Successful
+CMP-1452,2024-12-04,12,Stability Seeker,Google Search,Lead Gen Form,223884,2238840,26233,1259,177,0.98,Average
+CMP-1453,2024-01-12,1,Elite Tycoon,Facebook,Lead Gen Form,24833,496660,4414,176,141,1.13,Average
+CMP-1454,2023-06-17,6,Stability Seeker,Cold Call,Article,129458,2589160,49902,3592,36,1.56,Successful
+CMP-1455,2024-05-20,5,Global Citizen / Expat,Google Search,Short Video (Reel),249562,2495620,166505,24975,9,8.48,Successful
+CMP-1456,2023-02-26,2,Global Citizen / Expat,Instagram,Carousel,25911,518220,9673,773,33,1.93,Successful
+CMP-1457,2023-01-06,1,Global Citizen / Expat,Cold Call,Carousel,80607,1612140,15586,623,129,1.12,Average
+CMP-1458,2023-06-29,6,Global Citizen / Expat,Billboards,Article,206082,4121640,106496,10649,19,2.5,Successful
+CMP-1459,2023-09-20,9,Strategic Investor,LinkedIn,Lead Gen Form,233476,933904,8916,356,655,1.16,Average
+CMP-1460,2023-12-12,12,Strategic Investor,LinkedIn,Single Image,27774,111096,1082,43,645,0.96,Average
+CMP-1461,2023-11-08,11,Global Citizen / Expat,Billboards,Single Image,220645,4412900,43132,1725,127,0.85,Average
+CMP-1462,2023-05-23,5,Strategic Investor,Google Search,Lead Gen Form,205273,2052730,17721,708,289,0.99,Average
+CMP-1463,2025-02-17,2,Old Money / Aristocrat,Instagram,Article,64255,1285100,11836,473,135,0.84,Average
+CMP-1464,2023-06-22,6,Global Citizen / Expat,Instagram,Article,81758,1635160,94023,14103,5,4.32,Successful
+CMP-1465,2024-02-10,2,Successful Family,LinkedIn,Article,23021,92084,1002,40,575,1.16,Average
+CMP-1466,2024-01-08,1,Old Money / Aristocrat,Facebook,Carousel,137392,2747840,23527,941,146,0.87,Average
+CMP-1467,2023-03-11,3,Global Citizen / Expat,TikTok,Single Image,202048,10102400,95786,3831,52,1.05,Average
+CMP-1468,2023-05-12,5,Successful Family,Cold Call,Single Image,103783,2075659,21536,861,120,1.05,Average
+CMP-1469,2023-06-03,6,Elite Tycoon,Facebook,Lead Gen Form,197406,3948120,103389,10338,19,2.54,Successful
+CMP-1470,2024-11-06,11,Elite Tycoon,Google Search,Carousel,149463,1494630,40798,4079,36,2.92,Successful
+CMP-1471,2023-07-29,7,Global Citizen / Expat,LinkedIn,Carousel,135319,541276,6459,258,524,1.15,Average
+CMP-1472,2024-06-25,6,Stability Seeker,Cold Call,Article,236731,4734620,96656,6959,34,2.06,Successful
+CMP-1473,2024-05-15,5,Successful Family,Instagram,Single Image,215959,4319180,49373,1974,109,1.0,Average
+CMP-1474,2023-10-17,10,Old Money / Aristocrat,Facebook,Short Video (Reel),186268,3725360,39448,1577,118,0.85,Average
+CMP-1475,2023-01-28,1,Stability Seeker,LinkedIn,Carousel,210509,842036,4206,84,2506,0.58,Failed
+CMP-1476,2024-12-07,12,Old Money / Aristocrat,Billboards,Lead Gen Form,98925,1978500,16225,649,152,0.82,Average
+CMP-1477,2023-11-25,11,Elite Tycoon,Instagram,Lead Gen Form,97352,1947040,21300,852,114,1.03,Average
+CMP-1478,2023-07-01,7,Successful Family,Google Search,Carousel,25480,254800,2078,83,306,1.1,Average
+CMP-1479,2025-01-14,1,Successful Family,LinkedIn,Carousel,183944,735776,5894,235,782,1.14,Average
+CMP-1480,2023-03-28,3,Stability Seeker,TikTok,Carousel,117717,5885850,48465,1938,60,1.07,Average
+CMP-1481,2025-02-05,2,Global Citizen / Expat,Instagram,Carousel,248920,4978400,80969,6477,38,2.33,Successful
+CMP-1482,2024-07-28,7,Old Money / Aristocrat,Facebook,Single Image,120386,2407720,23633,945,127,0.95,Average
+CMP-1483,2023-02-15,2,Strategic Investor,Billboards,Article,96828,1936560,20889,835,115,0.99,Average
+CMP-1484,2025-02-07,2,Elite Tycoon,TikTok,Lead Gen Form,57507,2875350,2774,11,5227,0.1,Failed
+CMP-1485,2024-07-07,7,Strategic Investor,Facebook,Lead Gen Form,207105,4142100,35870,1434,144,1.14,Average
+CMP-1486,2023-05-09,5,Successful Family,Billboards,Carousel,231619,4632380,50013,2000,115,0.93,Average
+CMP-1487,2024-10-09,10,Strategic Investor,Billboards,Short Video (Reel),183040,3660800,41163,1646,111,0.92,Average
+CMP-1488,2023-10-18,10,Elite Tycoon,Cold Call,Article,183972,3679440,31128,1245,147,0.95,Average
+CMP-1489,2023-08-07,8,Strategic Investor,TikTok,Carousel,99105,4955250,39643,1585,62,0.88,Average
+CMP-1490,2023-01-21,1,Strategic Investor,Billboards,Lead Gen Form,36299,725980,7320,292,124,1.03,Average
+CMP-1491,2023-10-05,10,Strategic Investor,Cold Call,Carousel,238851,4777020,51196,2047,116,1.06,Average
+CMP-1492,2023-08-20,8,Stability Seeker,Instagram,Carousel,114698,2293960,26086,1043,109,1.16,Average
+CMP-1493,2024-06-08,6,Global Citizen / Expat,TikTok,Single Image,55519,2775950,57189,5718,9,2.5,Successful
+CMP-1494,2024-02-25,2,Old Money / Aristocrat,TikTok,Carousel,29973,1498650,16975,679,44,1.03,Average
+CMP-1495,2024-12-18,12,Elite Tycoon,Cold Call,Carousel,184408,3688160,42200,1688,109,0.86,Average
+CMP-1496,2024-12-12,12,Successful Family,LinkedIn,Single Image,110113,440452,4074,162,679,1.13,Average
+CMP-1497,2024-07-09,7,Elite Tycoon,Google Search,Article,62842,628420,35184,5277,11,6.04,Successful
+CMP-1498,2023-04-09,4,Old Money / Aristocrat,Facebook,Lead Gen Form,95297,1905940,20979,839,113,1.01,Average
+CMP-1499,2023-10-01,10,Global Citizen / Expat,LinkedIn,Carousel,124749,498996,5846,233,535,1.05,Average
+CMP-1500,2023-06-03,6,Old Money / Aristocrat,TikTok,Single Image,90574,4528700,36718,1468,61,0.82,Average
+CMP-1501,2024-06-29,6,Stability Seeker,TikTok,Carousel,35495,1774750,15359,614,57,0.88,Average
+CMP-1502,2024-03-14,3,Global Citizen / Expat,Billboards,Single Image,64085,1281700,11317,452,141,0.87,Average
+CMP-1503,2023-08-09,8,Strategic Investor,Facebook,Carousel,226813,4536260,52839,2113,107,0.97,Average
+CMP-1504,2023-12-27,12,Elite Tycoon,Billboards,Article,26301,526020,14038,1403,18,2.26,Successful
+CMP-1505,2024-08-23,8,Strategic Investor,LinkedIn,Lead Gen Form,66432,265728,2194,87,763,1.08,Average
+CMP-1506,2023-07-19,7,Old Money / Aristocrat,TikTok,Single Image,184971,9248550,105069,4202,44,1.02,Average
+CMP-1507,2023-05-13,5,Strategic Investor,Google Search,Article,106345,1063450,12487,499,213,0.83,Average
+CMP-1508,2024-02-11,2,Global Citizen / Expat,Instagram,Carousel,109021,2180420,43796,3503,31,2.31,Successful
+CMP-1509,2023-07-25,7,Successful Family,LinkedIn,Single Image,220076,880304,7638,305,721,0.81,Average
+CMP-1510,2024-01-12,1,Strategic Investor,Billboards,Lead Gen Form,47592,951840,11306,452,105,1.11,Average
+CMP-1511,2023-04-01,4,Global Citizen / Expat,Cold Call,Short Video (Reel),205386,4107720,50217,3013,68,1.24,Average
+CMP-1512,2024-12-11,12,Old Money / Aristocrat,Facebook,Article,45803,916060,8013,320,143,1.03,Average
+CMP-1513,2024-04-16,4,Strategic Investor,LinkedIn,Lead Gen Form,91532,366128,3092,123,744,1.12,Average
+CMP-1514,2024-05-14,5,Stability Seeker,LinkedIn,Carousel,239909,959636,5739,114,2104,0.55,Failed
+CMP-1515,2024-08-27,8,Old Money / Aristocrat,Google Search,Single Image,116268,1162680,10400,416,279,0.8,Average
+CMP-1516,2023-05-14,5,Old Money / Aristocrat,TikTok,Article,149535,7476750,64665,2586,57,1.19,Average
+CMP-1517,2024-08-24,8,Elite Tycoon,Billboards,Lead Gen Form,97817,1956340,98398,14759,6,6.63,Successful
+CMP-1518,2023-06-25,6,Elite Tycoon,LinkedIn,Single Image,17567,70268,1451,145,121,2.35,Successful
+CMP-1519,2024-12-19,12,Successful Family,Facebook,Single Image,110323,2206460,18251,730,151,0.83,Average
+CMP-1520,2024-06-28,6,Old Money / Aristocrat,Google Search,Article,99432,994320,8712,348,285,1.15,Average
+CMP-1521,2023-12-18,12,Elite Tycoon,Instagram,Single Image,112603,2252060,25525,1021,110,1.02,Average
+CMP-1522,2024-10-17,10,Global Citizen / Expat,TikTok,Carousel,130801,6540050,74598,2983,43,1.07,Average
+CMP-1523,2024-05-17,5,Global Citizen / Expat,Billboards,Short Video (Reel),104172,2083440,90664,13599,7,4.42,Successful
+CMP-1524,2023-09-01,9,Stability Seeker,TikTok,Carousel,213163,10658150,89630,3585,59,1.02,Average
+CMP-1525,2024-10-24,10,Global Citizen / Expat,Cold Call,Article,109814,2196280,25244,1009,108,1.05,Average
+CMP-1526,2024-12-20,12,Elite Tycoon,Billboards,Single Image,185335,3706700,80133,8013,23,2.96,Successful
+CMP-1527,2024-07-03,7,Stability Seeker,TikTok,Carousel,97836,4891800,43608,1744,56,0.95,Average
+CMP-1528,2023-03-26,3,Elite Tycoon,Billboards,Short Video (Reel),149135,2982700,73172,7317,20,2.64,Successful
+CMP-1529,2024-03-07,3,Global Citizen / Expat,Cold Call,Lead Gen Form,53997,1079940,12269,490,110,1.14,Average
+CMP-1530,2023-08-09,8,Strategic Investor,TikTok,Carousel,208396,10419800,117935,4717,44,0.96,Average
+CMP-1531,2024-12-19,12,Successful Family,Cold Call,Carousel,178514,3570280,39085,1563,114,0.96,Average
+CMP-1532,2024-06-03,6,Successful Family,Google Search,Carousel,97217,972170,8503,340,285,1.06,Average
+CMP-1533,2023-10-10,10,Global Citizen / Expat,Instagram,Single Image,220250,4405000,87900,7032,31,2.15,Successful
+CMP-1534,2024-05-23,5,Stability Seeker,TikTok,Short Video (Reel),230921,11546050,116401,4656,49,1.09,Average
+CMP-1535,2024-11-27,11,Global Citizen / Expat,TikTok,Carousel,20956,1047800,9298,371,56,0.9,Average
+CMP-1536,2023-04-04,4,Old Money / Aristocrat,Google Search,Lead Gen Form,17208,172080,1841,73,235,0.95,Average
+CMP-1537,2024-06-02,6,Elite Tycoon,Cold Call,Short Video (Reel),153579,3071580,91251,9125,16,2.17,Successful
+CMP-1538,2024-12-03,12,Stability Seeker,LinkedIn,Single Image,74738,298952,1428,28,2669,0.42,Failed
+CMP-1539,2024-12-24,12,Elite Tycoon,Instagram,Carousel,135020,2700400,31037,1241,108,1.14,Average
+CMP-1540,2025-02-07,2,Stability Seeker,TikTok,Short Video (Reel),39520,1976000,19830,793,49,1.09,Average
+CMP-1541,2025-03-03,3,Old Money / Aristocrat,Cold Call,Lead Gen Form,170321,3406420,28361,1134,150,0.99,Average
+CMP-1542,2024-07-08,7,Old Money / Aristocrat,TikTok,Short Video (Reel),36679,1833950,16592,663,55,0.95,Average
+CMP-1543,2024-08-03,8,Elite Tycoon,Facebook,Lead Gen Form,70124,1402480,40715,4071,17,2.62,Successful
+CMP-1544,2024-07-29,7,Strategic Investor,Billboards,Single Image,233883,4677660,39610,1584,147,0.89,Average
+CMP-1545,2023-07-13,7,Successful Family,Cold Call,Lead Gen Form,55778,1115560,12937,517,107,1.2,Average
+CMP-1546,2023-10-11,10,Elite Tycoon,Facebook,Article,147812,2956240,25198,1007,146,1.16,Average
+CMP-1547,2023-01-30,1,Old Money / Aristocrat,Instagram,Article,155851,3117020,25685,1027,151,1.17,Average
+CMP-1548,2023-01-08,1,Global Citizen / Expat,Google Search,Carousel,125269,1252690,25660,2052,61,2.33,Successful
+CMP-1549,2024-09-19,9,Elite Tycoon,Facebook,Lead Gen Form,180040,3600800,79424,7942,22,2.19,Successful
+CMP-1550,2024-06-22,6,Elite Tycoon,Billboards,Single Image,165757,3315140,221793,33268,4,5.93,Successful
+CMP-1551,2024-01-29,1,Successful Family,Billboards,Carousel,139825,2796500,26136,1045,133,0.91,Average
+CMP-1552,2025-01-27,1,Successful Family,LinkedIn,Single Image,201745,806980,7864,314,642,0.89,Average
+CMP-1553,2023-07-09,7,Successful Family,Billboards,Carousel,124710,2494200,29007,1160,107,1.18,Average
+CMP-1554,2024-11-20,11,Strategic Investor,Facebook,Lead Gen Form,84333,1686660,13663,546,154,1.05,Average
+CMP-1555,2024-02-27,2,Old Money / Aristocrat,TikTok,Carousel,29848,1492400,17248,689,43,0.91,Average
+CMP-1556,2023-02-08,2,Old Money / Aristocrat,Google Search,Carousel,111464,1114640,10584,423,263,1.14,Average
+CMP-1557,2024-05-29,5,Global Citizen / Expat,Billboards,Lead Gen Form,94716,1894320,40853,4085,23,2.83,Successful
+CMP-1558,2023-03-27,3,Elite Tycoon,Google Search,Lead Gen Form,60391,603910,16318,1631,37,2.81,Successful
+CMP-1559,2024-04-28,4,Strategic Investor,Google Search,Short Video (Reel),240954,2409540,26891,1075,224,0.9,Average
+CMP-1560,2024-07-17,7,Stability Seeker,LinkedIn,Short Video (Reel),206712,826848,3351,67,3085,0.49,Failed
+CMP-1561,2024-10-21,10,Elite Tycoon,TikTok,Single Image,69532,3476600,2853,11,6321,0.11,Failed
+CMP-1562,2023-07-01,7,Old Money / Aristocrat,Cold Call,Short Video (Reel),171764,3435280,38101,1524,112,0.84,Average
+CMP-1563,2023-10-23,10,Successful Family,Instagram,Single Image,228181,4563620,42177,1687,135,0.84,Average
+CMP-1564,2023-12-01,12,Elite Tycoon,Instagram,Single Image,21065,421300,4024,160,131,1.12,Average
+CMP-1565,2024-05-18,5,Strategic Investor,LinkedIn,Short Video (Reel),108592,434368,5140,205,529,1.07,Average
+CMP-1566,2024-04-18,4,Elite Tycoon,TikTok,Single Image,109385,5469250,5248,20,5469,0.09,Failed
+CMP-1567,2025-01-30,1,Global Citizen / Expat,Cold Call,Lead Gen Form,74409,1488180,15193,607,122,0.83,Average
+CMP-1568,2024-11-09,11,Old Money / Aristocrat,LinkedIn,Single Image,132308,529232,4658,186,711,0.86,Average
+CMP-1569,2024-06-24,6,Stability Seeker,LinkedIn,Short Video (Reel),30836,123344,602,12,2569,0.49,Failed
+CMP-1570,2023-08-24,8,Successful Family,Billboards,Single Image,48745,974900,9698,387,125,1.2,Average
+CMP-1571,2025-01-18,1,Elite Tycoon,Cold Call,Lead Gen Form,83941,1678820,19412,776,108,0.98,Average
+CMP-1572,2025-02-06,2,Global Citizen / Expat,Facebook,Short Video (Reel),214706,4294120,59221,3553,60,1.53,Successful
+CMP-1573,2024-11-20,11,Stability Seeker,Billboards,Lead Gen Form,167243,3344860,38654,1855,90,1.35,Average
+CMP-1574,2024-01-01,1,Strategic Investor,LinkedIn,Lead Gen Form,214761,859044,7301,292,735,0.98,Average
+CMP-1575,2024-07-21,7,Successful Family,TikTok,Carousel,42201,2110050,24742,989,42,0.86,Average
+CMP-1576,2024-05-17,5,Strategic Investor,Google Search,Lead Gen Form,180011,1800110,15910,636,283,1.06,Average
+CMP-1577,2023-09-30,9,Strategic Investor,TikTok,Single Image,151718,7585900,87418,3496,43,0.88,Average
+CMP-1578,2023-04-07,4,Strategic Investor,Google Search,Article,243085,2430850,21617,864,281,0.82,Average
+CMP-1579,2023-03-14,3,Successful Family,Facebook,Article,175729,3514580,31152,1246,141,1.16,Average
+CMP-1580,2024-01-15,1,Elite Tycoon,Cold Call,Article,22615,452300,4697,187,120,0.88,Average
+CMP-1581,2024-11-03,11,Elite Tycoon,Facebook,Article,123218,2464360,26101,1044,118,0.93,Average
+CMP-1582,2023-07-27,7,Elite Tycoon,Cold Call,Carousel,160080,3201600,83953,8395,19,2.21,Successful
+CMP-1583,2025-02-14,2,Global Citizen / Expat,TikTok,Short Video (Reel),79023,3951150,67427,4045,19,1.47,Average
+CMP-1584,2023-05-09,5,Successful Family,Google Search,Article,133636,1336360,15049,601,222,0.88,Average
+CMP-1585,2024-11-23,11,Successful Family,TikTok,Lead Gen Form,96830,4841500,48550,1942,49,1.0,Average
+CMP-1586,2023-07-16,7,Global Citizen / Expat,Billboards,Single Image,143214,2864280,63924,6392,22,2.36,Successful
+CMP-1587,2023-09-05,9,Strategic Investor,Facebook,Single Image,246958,4939160,45881,1835,134,0.87,Average
+CMP-1588,2024-03-18,3,Stability Seeker,Instagram,Short Video (Reel),99858,1997160,23910,956,104,1.08,Average
+CMP-1589,2024-11-25,11,Stability Seeker,Cold Call,Carousel,140833,2816660,58569,4216,33,2.09,Successful
+CMP-1590,2023-02-26,2,Successful Family,Instagram,Short Video (Reel),92929,1858580,22014,880,105,1.13,Average
+CMP-1591,2023-04-10,4,Stability Seeker,Instagram,Article,78912,1578240,14332,573,137,1.0,Average
+CMP-1592,2024-03-10,3,Elite Tycoon,Google Search,Article,222672,2226720,65211,6521,34,2.25,Successful
+CMP-1593,2024-04-19,4,Old Money / Aristocrat,Instagram,Single Image,203403,4068060,47827,1913,106,0.94,Average
+CMP-1594,2023-01-18,1,Stability Seeker,LinkedIn,Carousel,65155,260620,1377,27,2413,0.51,Failed
+CMP-1595,2023-06-09,6,Global Citizen / Expat,Google Search,Carousel,148215,1482150,66947,10042,14,5.57,Successful
+CMP-1596,2024-12-21,12,Stability Seeker,Billboards,Short Video (Reel),163944,3278880,26401,1056,155,0.93,Average
+CMP-1597,2023-04-10,4,Global Citizen / Expat,Facebook,Single Image,213521,4270420,41411,1656,128,0.98,Average
+CMP-1598,2023-08-10,8,Old Money / Aristocrat,Cold Call,Article,200538,4010760,43558,1742,115,1.08,Average
+CMP-1599,2024-11-29,11,Global Citizen / Expat,TikTok,Lead Gen Form,140508,7025400,76602,3064,45,1.01,Average
+CMP-1600,2024-06-19,6,Old Money / Aristocrat,TikTok,Article,104007,5200350,45566,1822,57,1.05,Average
+CMP-1601,2023-03-09,3,Global Citizen / Expat,TikTok,Article,103871,5193550,48143,1925,53,0.94,Average
+CMP-1602,2023-05-21,5,Strategic Investor,TikTok,Carousel,144267,7213350,74313,2972,48,1.13,Average
+CMP-1603,2024-09-05,9,Global Citizen / Expat,TikTok,Article,134651,6732550,173525,17352,7,2.04,Successful
+CMP-1604,2024-03-06,3,Old Money / Aristocrat,Facebook,Lead Gen Form,84874,1697480,17322,692,122,0.82,Average
+CMP-1605,2024-09-23,9,Elite Tycoon,Facebook,Article,37110,742200,21348,2134,17,2.46,Successful
+CMP-1606,2024-09-03,9,Old Money / Aristocrat,Facebook,Lead Gen Form,191344,3826880,40391,1615,118,1.06,Average
+CMP-1607,2024-09-07,9,Strategic Investor,Instagram,Lead Gen Form,45646,912920,9677,387,117,1.0,Average
+CMP-1608,2023-09-12,9,Successful Family,Billboards,Article,152935,3058700,30448,1217,125,0.88,Average
+CMP-1609,2024-05-22,5,Successful Family,Google Search,Short Video (Reel),247753,2477530,20220,808,306,1.19,Average
+CMP-1610,2024-09-07,9,Old Money / Aristocrat,LinkedIn,Lead Gen Form,225255,901020,9891,395,570,0.98,Average
+CMP-1611,2023-12-19,12,Elite Tycoon,LinkedIn,Single Image,249491,997964,29028,2902,85,2.62,Successful
+CMP-1612,2023-05-26,5,Stability Seeker,Cold Call,Single Image,91455,1829100,32750,2358,38,1.58,Successful
+CMP-1613,2025-02-03,2,Successful Family,Google Search,Short Video (Reel),97010,970100,10092,403,240,1.07,Average
+CMP-1614,2025-02-19,2,Successful Family,Google Search,Carousel,174733,1747330,14029,561,311,0.98,Average
+CMP-1615,2023-10-02,10,Stability Seeker,Facebook,Short Video (Reel),103027,2060540,38526,2773,37,2.0,Successful
+CMP-1616,2024-09-10,9,Elite Tycoon,LinkedIn,Single Image,148824,595296,15855,1585,93,2.52,Successful
+CMP-1617,2023-02-20,2,Successful Family,TikTok,Carousel,48344,2417200,27225,1089,44,1.08,Average
+CMP-1618,2024-11-16,11,Global Citizen / Expat,TikTok,Carousel,91428,4571400,40133,1605,56,0.87,Average
+CMP-1619,2024-04-13,4,Stability Seeker,Cold Call,Carousel,232831,4656620,82652,5950,39,1.47,Average
+CMP-1620,2023-08-05,8,Successful Family,Instagram,Short Video (Reel),179031,3580620,37572,1502,119,0.91,Average
+CMP-1621,2025-02-26,2,Elite Tycoon,Google Search,Single Image,151325,1513250,37766,3776,40,2.37,Successful
+CMP-1622,2023-12-16,12,Elite Tycoon,Google Search,Carousel,145098,1450980,31445,3144,46,2.0,Successful
+CMP-1623,2024-03-06,3,Strategic Investor,TikTok,Single Image,35992,1799600,16030,641,56,0.87,Average
+CMP-1624,2024-04-17,4,Global Citizen / Expat,Billboards,Carousel,201128,4022560,45506,1820,110,1.15,Average
+CMP-1625,2023-09-13,9,Old Money / Aristocrat,Cold Call,Carousel,151921,3038420,34239,1369,110,0.86,Average
+CMP-1626,2025-02-02,2,Stability Seeker,Facebook,Lead Gen Form,160768,3215360,67805,5858,27,2.27,Successful
+CMP-1627,2025-01-03,1,Strategic Investor,Instagram,Carousel,15857,317140,3605,144,110,1.1,Average
+CMP-1628,2025-01-15,1,Old Money / Aristocrat,Cold Call,Article,136236,2724720,32372,1294,105,1.17,Average
+CMP-1629,2023-09-24,9,Strategic Investor,Instagram,Short Video (Reel),146603,2932060,25076,1003,146,1.05,Average
+CMP-1630,2023-01-13,1,Strategic Investor,Cold Call,Article,43391,867820,9213,368,117,0.88,Average
+CMP-1631,2024-04-08,4,Successful Family,Google Search,Single Image,200486,2004860,23225,929,215,1.19,Average
+CMP-1632,2024-01-18,1,Old Money / Aristocrat,LinkedIn,Short Video (Reel),60526,242104,2578,103,587,1.14,Average
+CMP-1633,2023-07-27,7,Successful Family,Billboards,Article,57752,1155040,13326,533,108,0.85,Average
+CMP-1634,2023-02-08,2,Elite Tycoon,LinkedIn,Single Image,73682,294728,7394,739,99,2.01,Successful
+CMP-1635,2025-02-18,2,Strategic Investor,Instagram,Lead Gen Form,217264,4345280,37891,1515,143,0.95,Average
+CMP-1636,2023-01-27,1,Global Citizen / Expat,Facebook,Carousel,188839,3776780,38236,1529,123,1.14,Average
+CMP-1637,2024-07-17,7,Strategic Investor,Billboards,Single Image,246107,4922140,42863,1714,143,0.98,Average
+CMP-1638,2023-03-13,3,Stability Seeker,Google Search,Carousel,52041,520409,6235,249,209,0.96,Average
+CMP-1639,2024-03-22,3,Global Citizen / Expat,Google Search,Article,196173,1961730,32090,2567,76,1.98,Successful
+CMP-1640,2024-03-09,3,Strategic Investor,Billboards,Single Image,172808,3456160,39715,1588,108,0.82,Average
+CMP-1641,2024-01-12,1,Successful Family,Instagram,Single Image,173081,3461620,38156,1526,113,0.89,Average
+CMP-1642,2024-07-30,7,Stability Seeker,Facebook,Carousel,235472,4709440,78373,5642,41,1.45,Average
+CMP-1643,2024-03-17,3,Global Citizen / Expat,Billboards,Single Image,86532,1730640,20425,817,105,0.97,Average
+CMP-1644,2023-03-24,3,Strategic Investor,Instagram,Carousel,39857,797140,8855,354,112,1.18,Average
+CMP-1645,2023-05-01,5,Stability Seeker,Cold Call,Carousel,56897,1137940,23951,1724,33,1.69,Successful
+CMP-1646,2023-01-31,1,Old Money / Aristocrat,TikTok,Lead Gen Form,226429,11321450,97479,3899,58,0.8,Average
+CMP-1647,2024-01-25,1,Successful Family,Instagram,Lead Gen Form,222250,4445000,39362,1574,141,0.81,Average
+CMP-1648,2024-07-14,7,Strategic Investor,LinkedIn,Article,242489,969956,8884,355,683,1.17,Average
+CMP-1649,2024-03-22,3,Old Money / Aristocrat,Facebook,Carousel,153320,3066400,26159,1046,146,1.08,Average
+CMP-1650,2024-04-12,4,Global Citizen / Expat,LinkedIn,Carousel,208158,832632,9261,370,562,0.92,Average
+CMP-1651,2024-07-31,7,Successful Family,LinkedIn,Short Video (Reel),192482,769928,7868,314,613,0.82,Average
+CMP-1652,2024-03-03,3,Old Money / Aristocrat,TikTok,Lead Gen Form,144225,7211250,65768,2630,54,1.09,Average
+CMP-1653,2023-08-24,8,Successful Family,TikTok,Single Image,193264,9663200,103541,4141,46,0.81,Average
+CMP-1654,2024-12-17,12,Global Citizen / Expat,Facebook,Article,243291,4865820,57179,2287,106,0.93,Average
+CMP-1655,2024-04-01,4,Old Money / Aristocrat,Cold Call,Short Video (Reel),107369,2147380,20483,819,131,1.14,Average
+CMP-1656,2023-03-04,3,Global Citizen / Expat,TikTok,Lead Gen Form,118991,5949550,71116,2844,41,1.16,Average
+CMP-1657,2024-06-05,6,Stability Seeker,Instagram,Lead Gen Form,151122,3022440,30247,1451,104,1.41,Average
+CMP-1658,2023-04-20,4,Strategic Investor,TikTok,Single Image,216573,10828650,114646,4585,47,1.18,Average
+CMP-1659,2024-08-28,8,Elite Tycoon,Billboards,Short Video (Reel),90712,1814240,134806,20220,4,5.55,Successful
+CMP-1660,2023-10-29,10,Successful Family,Facebook,Article,134472,2689440,31536,1261,106,1.07,Average
+CMP-1661,2023-03-27,3,Old Money / Aristocrat,LinkedIn,Article,225660,902640,9179,367,614,0.89,Average
+CMP-1662,2024-01-29,1,Stability Seeker,LinkedIn,Lead Gen Form,196816,787264,4830,115,1711,0.56,Failed
+CMP-1663,2024-04-16,4,Elite Tycoon,Billboards,Article,46775,935500,25953,2595,18,2.64,Successful
+CMP-1664,2023-11-26,11,Stability Seeker,Instagram,Short Video (Reel),45767,915340,7915,316,144,0.95,Average
+CMP-1665,2023-12-28,12,Stability Seeker,Instagram,Carousel,141159,2823180,26916,1076,131,1.1,Average
+CMP-1666,2025-01-20,1,Global Citizen / Expat,Cold Call,Single Image,194286,3885720,41705,1668,116,0.95,Average
+CMP-1667,2024-08-23,8,Strategic Investor,Cold Call,Lead Gen Form,37803,756060,8139,325,116,1.03,Average
+CMP-1668,2023-04-18,4,Old Money / Aristocrat,Billboards,Short Video (Reel),69677,1393540,14675,587,118,1.06,Average
+CMP-1669,2024-02-14,2,Successful Family,TikTok,Article,71774,3588700,33283,1331,53,0.96,Average
+CMP-1670,2025-02-21,2,Global Citizen / Expat,Facebook,Short Video (Reel),140102,2802040,45912,2754,50,1.78,Successful
+CMP-1671,2024-12-08,12,Strategic Investor,TikTok,Single Image,175330,8766500,79616,3184,55,1.08,Average
+CMP-1672,2024-10-18,10,Strategic Investor,Cold Call,Short Video (Reel),171541,3430820,29454,1178,145,0.81,Average
+CMP-1673,2023-01-03,1,Successful Family,Cold Call,Carousel,109584,2191680,19554,782,140,1.14,Average
+CMP-1674,2023-05-10,5,Global Citizen / Expat,Billboards,Article,234952,4699040,110709,11070,21,2.29,Successful
+CMP-1675,2024-08-29,8,Old Money / Aristocrat,Instagram,Lead Gen Form,208317,4166340,43394,1735,120,0.91,Average
+CMP-1676,2023-03-11,3,Successful Family,Instagram,Article,190171,3803420,32831,1313,144,1.11,Average
+CMP-1677,2023-10-25,10,Strategic Investor,Instagram,Lead Gen Form,29103,582060,6714,268,108,1.1,Average
+CMP-1678,2023-12-21,12,Successful Family,LinkedIn,Single Image,243275,973100,10253,410,593,1.1,Average
+CMP-1679,2023-08-14,8,Old Money / Aristocrat,Instagram,Article,164842,3296840,38851,1554,106,1.15,Average
+CMP-1680,2023-03-05,3,Old Money / Aristocrat,LinkedIn,Carousel,57276,229104,1874,74,774,1.11,Average
+CMP-1681,2024-12-10,12,Stability Seeker,Billboards,Carousel,196782,3935640,34539,1381,142,0.98,Average
+CMP-1682,2023-12-20,12,Stability Seeker,Cold Call,Short Video (Reel),161438,3228760,50781,3656,44,1.64,Successful
+CMP-1683,2024-01-18,1,Old Money / Aristocrat,Google Search,Carousel,55116,551160,5473,218,252,0.87,Average
+CMP-1684,2023-10-01,10,Stability Seeker,TikTok,Article,104662,5233100,45608,1824,57,1.07,Average
+CMP-1685,2023-04-21,4,Strategic Investor,Billboards,Carousel,183269,3665380,39427,1577,116,1.03,Average
+CMP-1686,2024-04-23,4,Successful Family,Facebook,Article,41353,827060,8888,355,116,0.83,Average
+CMP-1687,2024-03-01,3,Old Money / Aristocrat,Facebook,Carousel,15765,315300,3489,139,113,1.19,Average
+CMP-1688,2023-01-05,1,Strategic Investor,Cold Call,Lead Gen Form,60616,1212320,13112,524,115,1.09,Average
+CMP-1689,2023-06-27,6,Global Citizen / Expat,LinkedIn,Short Video (Reel),147669,590676,9677,580,254,1.63,Successful
+CMP-1690,2024-05-21,5,Stability Seeker,LinkedIn,Single Image,196777,787108,4625,92,2138,0.43,Failed
+CMP-1691,2023-03-23,3,Strategic Investor,Cold Call,Short Video (Reel),194162,3883240,35307,1412,137,0.91,Average
+CMP-1692,2023-02-18,2,Successful Family,LinkedIn,Single Image,62128,248512,2043,81,767,0.93,Average
+CMP-1693,2024-05-19,5,Strategic Investor,Billboards,Article,45470,909400,8537,341,133,1.13,Average
+CMP-1694,2024-07-04,7,Strategic Investor,Google Search,Carousel,97036,970360,10132,405,239,0.83,Average
+CMP-1695,2024-10-06,10,Global Citizen / Expat,Google Search,Carousel,84153,841530,19277,1542,54,1.78,Successful
+CMP-1696,2024-07-17,7,Strategic Investor,Billboards,Lead Gen Form,213755,4275100,34425,1377,155,1.18,Average
+CMP-1697,2024-12-17,12,Stability Seeker,LinkedIn,Carousel,36954,147816,847,16,2309,0.47,Failed
+CMP-1698,2023-11-14,11,Global Citizen / Expat,LinkedIn,Short Video (Reel),73551,294204,3969,238,309,1.46,Average
+CMP-1699,2024-04-05,4,Stability Seeker,TikTok,Single Image,229679,11483950,99631,3985,57,0.98,Average
+CMP-1700,2024-10-13,10,Strategic Investor,Google Search,Single Image,85930,859300,9594,383,224,1.02,Average
+CMP-1701,2023-04-18,4,Elite Tycoon,Facebook,Short Video (Reel),37586,751720,7072,282,133,1.01,Average
+CMP-1702,2023-10-23,10,Successful Family,Instagram,Carousel,183099,3661980,41074,1642,111,0.81,Average
+CMP-1703,2023-09-02,9,Global Citizen / Expat,Facebook,Article,68174,1363480,40857,4085,16,2.57,Successful
+CMP-1704,2024-05-22,5,Old Money / Aristocrat,Cold Call,Single Image,160561,3211220,36095,1443,111,0.88,Average
+CMP-1705,2023-05-14,5,Stability Seeker,TikTok,Article,168693,8434650,85242,3409,49,0.87,Average
+CMP-1706,2023-02-22,2,Strategic Investor,Facebook,Single Image,242589,4851780,52884,2115,114,0.84,Average
+CMP-1707,2024-05-11,5,Old Money / Aristocrat,LinkedIn,Carousel,211855,847420,10131,405,523,1.03,Average
+CMP-1708,2023-08-31,8,Global Citizen / Expat,Google Search,Carousel,216381,2163810,117246,17586,12,5.25,Successful
+CMP-1709,2024-04-20,4,Global Citizen / Expat,Billboards,Carousel,176133,3522660,36668,1466,120,0.91,Average
+CMP-1710,2025-01-20,1,Old Money / Aristocrat,LinkedIn,Single Image,203926,815704,7810,312,653,0.92,Average
+CMP-1711,2024-11-12,11,Stability Seeker,Facebook,Article,159074,3181480,65025,4681,33,1.86,Successful
+CMP-1712,2024-06-21,6,Old Money / Aristocrat,TikTok,Single Image,129121,6456050,53856,2154,59,0.88,Average
+CMP-1713,2024-07-22,7,Stability Seeker,Billboards,Carousel,191360,3827200,41427,1657,115,0.81,Average
+CMP-1714,2023-08-03,8,Successful Family,Cold Call,Short Video (Reel),100864,2017280,23851,954,105,0.97,Average
+CMP-1715,2023-09-14,9,Global Citizen / Expat,Billboards,Lead Gen Form,74804,1496080,35195,3519,21,2.3,Successful
+CMP-1716,2024-10-16,10,Stability Seeker,Cold Call,Single Image,190657,3813140,79213,5703,33,1.76,Successful
+CMP-1717,2023-10-04,10,Global Citizen / Expat,Google Search,Short Video (Reel),28997,289970,9988,1198,24,2.97,Successful
+CMP-1718,2024-10-26,10,Elite Tycoon,LinkedIn,Article,186271,745084,21200,2120,87,2.79,Successful
+CMP-1719,2023-12-26,12,Strategic Investor,LinkedIn,Carousel,132579,530316,5842,233,569,1.04,Average
+CMP-1720,2024-10-04,10,Global Citizen / Expat,Instagram,Lead Gen Form,211480,4229600,75117,6009,35,2.31,Successful
+CMP-1721,2024-07-19,7,Strategic Investor,Instagram,Single Image,175172,3503440,35033,1401,125,0.89,Average
+CMP-1722,2023-02-16,2,Global Citizen / Expat,Billboards,Carousel,192085,3841700,39396,1575,121,0.97,Average
+CMP-1723,2023-04-21,4,Stability Seeker,Billboards,Single Image,99174,1983480,17003,680,145,1.11,Average
+CMP-1724,2024-01-03,1,Stability Seeker,Instagram,Lead Gen Form,215611,4312220,44022,2113,102,1.11,Average
+CMP-1725,2023-01-07,1,Global Citizen / Expat,Instagram,Short Video (Reel),49010,980200,31551,3786,12,2.7,Successful
+CMP-1726,2023-01-27,1,Successful Family,LinkedIn,Article,222267,889068,10565,422,526,1.01,Average
+CMP-1727,2023-03-26,3,Global Citizen / Expat,Google Search,Lead Gen Form,63803,638030,12029,962,66,2.15,Successful
+CMP-1728,2025-02-01,2,Strategic Investor,Billboards,Carousel,186527,3730540,36428,1457,128,1.08,Average
+CMP-1729,2023-10-25,10,Strategic Investor,TikTok,Short Video (Reel),224718,11235900,116355,4654,48,1.09,Average
+CMP-1730,2023-07-26,7,Elite Tycoon,Google Search,Article,67531,675310,35674,5351,12,6.22,Successful
+CMP-1731,2024-02-09,2,Elite Tycoon,Facebook,Short Video (Reel),142984,2859680,33049,1321,108,0.91,Average
+CMP-1732,2023-03-13,3,Old Money / Aristocrat,Google Search,Carousel,36489,364890,3931,157,232,1.13,Average
+CMP-1733,2024-02-03,2,Stability Seeker,Cold Call,Short Video (Reel),113815,2276300,36590,2634,43,2.03,Successful
+CMP-1734,2023-08-18,8,Stability Seeker,LinkedIn,Carousel,152023,608092,3439,68,2235,0.41,Failed
+CMP-1735,2023-10-04,10,Elite Tycoon,Cold Call,Short Video (Reel),232862,4657240,38058,1522,152,1.1,Average
+CMP-1736,2024-12-13,12,Old Money / Aristocrat,Instagram,Lead Gen Form,192342,3846840,46015,1840,104,0.82,Average
+CMP-1737,2024-07-29,7,Global Citizen / Expat,Cold Call,Carousel,35619,712380,17614,1761,20,2.58,Successful
+CMP-1738,2024-02-18,2,Global Citizen / Expat,Instagram,Carousel,62416,1248320,29109,2328,26,2.19,Successful
+CMP-1739,2023-12-16,12,Successful Family,TikTok,Short Video (Reel),141327,7066350,80529,3221,43,1.06,Average
+CMP-1740,2023-09-22,9,Stability Seeker,Facebook,Article,161148,3222960,50116,3608,44,2.11,Successful
+CMP-1741,2023-03-13,3,Successful Family,Cold Call,Carousel,199111,3982220,43611,1744,114,0.98,Average
+CMP-1742,2023-07-18,7,Old Money / Aristocrat,Cold Call,Short Video (Reel),170877,3417540,30256,1210,141,0.96,Average
+CMP-1743,2024-03-26,3,Strategic Investor,Cold Call,Lead Gen Form,130344,2606880,21863,874,149,0.85,Average
+CMP-1744,2023-01-01,1,Strategic Investor,Billboards,Short Video (Reel),86823,1736460,16614,664,130,1.12,Average
+CMP-1745,2023-09-08,9,Strategic Investor,LinkedIn,Article,102952,411808,4328,173,595,1.0,Average
+CMP-1746,2023-11-05,11,Elite Tycoon,Cold Call,Short Video (Reel),202967,4059340,39791,1591,127,1.09,Average
+CMP-1747,2023-10-28,10,Strategic Investor,Billboards,Lead Gen Form,207217,4144340,36142,1445,143,0.94,Average
+CMP-1748,2024-08-27,8,Stability Seeker,Cold Call,Lead Gen Form,132311,2646220,67899,5866,22,1.79,Successful
+CMP-1749,2023-03-27,3,Old Money / Aristocrat,Facebook,Article,97421,1948420,17210,688,141,0.94,Average
+CMP-1750,2024-04-09,4,Stability Seeker,TikTok,Short Video (Reel),180180,9009000,92942,3717,48,0.88,Average
+CMP-1751,2023-10-06,10,Global Citizen / Expat,Billboards,Short Video (Reel),214513,4290260,63054,3783,56,1.52,Successful
+CMP-1752,2024-07-15,7,Strategic Investor,LinkedIn,Lead Gen Form,91641,366564,3656,146,627,0.8,Average
+CMP-1753,2023-03-19,3,Old Money / Aristocrat,Instagram,Article,238138,4762760,51021,2040,116,1.13,Average
+CMP-1754,2023-12-04,12,Global Citizen / Expat,Instagram,Single Image,66618,1332360,29789,2383,27,1.82,Successful
+CMP-1755,2023-11-18,11,Strategic Investor,Billboards,Short Video (Reel),126176,2523520,23165,926,136,0.87,Average
+CMP-1756,2024-10-09,10,Stability Seeker,Facebook,Short Video (Reel),88683,1773660,30746,2213,40,1.6,Successful
+CMP-1757,2023-11-29,11,Old Money / Aristocrat,Google Search,Lead Gen Form,88367,883670,9322,372,237,1.14,Average
+CMP-1758,2023-11-10,11,Global Citizen / Expat,Facebook,Short Video (Reel),71857,1437140,22704,1362,52,1.48,Average
+CMP-1759,2024-07-03,7,Old Money / Aristocrat,TikTok,Short Video (Reel),191679,9583950,101371,4054,47,1.0,Average
+CMP-1760,2024-07-03,7,Global Citizen / Expat,Instagram,Article,31729,634580,33444,5016,6,5.77,Successful
+CMP-1761,2024-03-23,3,Old Money / Aristocrat,TikTok,Short Video (Reel),191309,9565450,85090,3403,56,0.8,Average
+CMP-1762,2024-01-09,1,Strategic Investor,LinkedIn,Single Image,114430,457720,4175,167,685,0.83,Average
+CMP-1763,2023-10-20,10,Old Money / Aristocrat,Facebook,Carousel,163612,3272240,38138,1525,107,0.95,Average
+CMP-1764,2024-08-14,8,Elite Tycoon,Cold Call,Short Video (Reel),193819,3876380,107859,10785,17,2.48,Successful
+CMP-1765,2024-02-19,2,Stability Seeker,Billboards,Short Video (Reel),198684,3973680,42239,1689,117,1.13,Average
+CMP-1766,2024-07-23,7,Successful Family,Facebook,Short Video (Reel),207403,4148060,34418,1376,150,1.12,Average
+CMP-1767,2024-06-22,6,Successful Family,Billboards,Lead Gen Form,39524,790480,6770,270,146,0.83,Average
+CMP-1768,2024-11-06,11,Old Money / Aristocrat,Facebook,Article,147045,2940900,31414,1256,117,0.89,Average
+CMP-1769,2025-02-10,2,Global Citizen / Expat,Billboards,Short Video (Reel),228595,4571900,65437,3926,58,1.59,Successful
+CMP-1770,2025-01-24,1,Stability Seeker,TikTok,Short Video (Reel),110422,5521100,60572,2422,45,1.15,Average
+CMP-1771,2023-07-28,7,Successful Family,Google Search,Short Video (Reel),79339,793390,8887,355,223,0.88,Average
+CMP-1772,2023-10-08,10,Global Citizen / Expat,Billboards,Single Image,178289,3565780,35009,1400,127,1.17,Average
+CMP-1773,2024-08-21,8,Stability Seeker,Instagram,Lead Gen Form,17198,343960,3312,158,108,1.16,Average
+CMP-1774,2024-11-30,11,Elite Tycoon,LinkedIn,Short Video (Reel),227834,911336,25480,2548,89,2.65,Successful
+CMP-1775,2024-04-23,4,Stability Seeker,Google Search,Lead Gen Form,124699,1246990,15831,759,164,1.23,Average
+CMP-1776,2024-08-27,8,Stability Seeker,Instagram,Carousel,29978,599560,4999,199,150,0.86,Average
+CMP-1777,2024-03-05,3,Global Citizen / Expat,TikTok,Single Image,22870,1143500,11521,460,49,1.0,Average
+CMP-1778,2024-10-12,10,Global Citizen / Expat,LinkedIn,Short Video (Reel),67794,271176,3863,231,293,1.23,Average
+CMP-1779,2023-12-30,12,Stability Seeker,Instagram,Single Image,129068,2581360,26117,1044,123,0.96,Average
+CMP-1780,2023-08-18,8,Successful Family,Billboards,Single Image,131648,2632960,27610,1104,119,0.85,Average
+CMP-1781,2024-02-25,2,Stability Seeker,Billboards,Short Video (Reel),149088,2981760,25867,1034,144,0.94,Average
+CMP-1782,2024-06-27,6,Stability Seeker,Cold Call,Carousel,220802,4416040,65518,4717,46,1.92,Successful
+CMP-1783,2023-05-06,5,Old Money / Aristocrat,LinkedIn,Lead Gen Form,142634,570536,4623,184,775,0.88,Average
+CMP-1784,2024-08-15,8,Strategic Investor,TikTok,Article,118875,5943750,55479,2219,53,0.88,Average
+CMP-1785,2025-02-10,2,Old Money / Aristocrat,TikTok,Short Video (Reel),205887,10294350,112151,4486,45,1.0,Average
+CMP-1786,2025-02-03,2,Elite Tycoon,Google Search,Short Video (Reel),19551,195510,5827,582,33,2.42,Successful
+CMP-1787,2023-11-09,11,Elite Tycoon,Facebook,Short Video (Reel),79735,1594700,14067,562,141,1.09,Average
+CMP-1788,2024-09-17,9,Global Citizen / Expat,LinkedIn,Single Image,138340,553360,5619,224,617,0.92,Average
+CMP-1789,2024-12-26,12,Stability Seeker,Facebook,Carousel,123667,2473340,50930,3666,33,2.01,Successful
+CMP-1790,2024-10-25,10,Global Citizen / Expat,Google Search,Carousel,140005,1400050,32175,2574,54,1.88,Successful
+CMP-1791,2024-02-25,2,Successful Family,LinkedIn,Carousel,37613,150452,1353,54,696,1.05,Average
+CMP-1792,2023-04-14,4,Successful Family,Billboards,Lead Gen Form,221677,4433540,45729,1829,121,1.09,Average
+CMP-1793,2024-12-20,12,Elite Tycoon,Cold Call,Article,248334,4966680,41967,1678,147,1.05,Average
+CMP-1794,2024-07-28,7,Elite Tycoon,Google Search,Short Video (Reel),134195,1341950,93361,14004,9,5.77,Successful
+CMP-1795,2025-03-01,3,Global Citizen / Expat,Google Search,Short Video (Reel),83281,832810,26593,3191,26,2.52,Successful
+CMP-1796,2024-07-23,7,Global Citizen / Expat,Google Search,Article,74879,748790,32726,4908,15,5.41,Successful
+CMP-1797,2023-08-15,8,Successful Family,Billboards,Lead Gen Form,228058,4561160,52058,2082,109,0.98,Average
+CMP-1798,2024-02-06,2,Old Money / Aristocrat,Google Search,Short Video (Reel),155046,1550460,18526,741,209,0.91,Average
+CMP-1799,2023-08-02,8,Strategic Investor,Instagram,Short Video (Reel),130251,2605020,29215,1168,111,0.88,Average
